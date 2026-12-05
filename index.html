@@ -5,7 +5,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
 <style>
-:root{--paper:#eef1f3;--sheet:#fff;--ink:#16202b;--muted:#55636f;--line:#c9d1d8;--dye:#1f45a8}
+:root{--paper:#fdf6cf;--sheet:#fffdf1;--ink:#17141c;--muted:#554d61;--line:#d8cfae;--dye:#5b2a9d}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
 body{background:var(--paper);color:var(--ink);font:400 17px/1.6 Archivo,system-ui,sans-serif}
@@ -17,7 +17,7 @@ header .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 .brand b{background:var(--dye);color:#fff;width:38px;height:38px;display:grid;place-items:center;font-stretch:125%;clip-path:polygon(0 0,75% 0,100% 25%,100% 100%,0 100%)}
 nav{display:flex;gap:4px;overflow-x:auto;max-width:100%;min-width:0}
 nav a{color:var(--muted);text-decoration:none;padding:7px 13px;border-radius:99px;white-space:nowrap;font-size:15px}
-nav a:hover,nav a.here{background:#dbe1e8;color:var(--ink)}
+nav a:hover,nav a.here{background:#e9dff5;color:var(--ink)}
 h1{overflow-wrap:anywhere;font-size:clamp(38px,8.5vw,104px);line-height:.98;font-stretch:125%;font-weight:750;letter-spacing:-.02em}
 h2{font-size:32px;font-stretch:118%;line-height:1.15;margin-bottom:28px}
 h3{font-size:19px;line-height:1.3}
@@ -33,7 +33,7 @@ section.wrap{padding-top:72px;padding-bottom:8px}
 .stage{position:relative}
 .compare .slot{aspect-ratio:16/9} .compare .new .slot{aspect-ratio:auto}
 .compare .new{position:absolute;inset:0;clip-path:inset(0 0 0 var(--x))}
-.compare .new .slot{background:#e3e9f6;height:100%} .compare .new img{background:#e3e9f6}
+.compare .new .slot{background:#eee5f8;height:100%} .compare .new img{background:#eee5f8}
 .compare .old span{margin-right:50%} .compare .new span{margin-left:50%}
 .compare i{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:var(--dye)}
 .compare input{display:block;width:100%;margin-top:14px;accent-color:var(--dye)}
@@ -47,47 +47,61 @@ time{color:var(--muted)}
 figcaption{margin-top:12px} figcaption p{color:var(--muted)}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .cards article{background:var(--sheet);padding:22px;border-top:4px solid var(--dye)}
-.contact{background:var(--dye);color:#fff;margin-top:80px;padding:56px 0}
+.contact{background:var(--ink);color:#fff;margin-top:80px;padding:56px 0}
 .contact a{color:#fff} .contact :focus-visible{outline-color:#fff}
 @media(max-width:720px){.two,.grid,.cards,.list li{grid-template-columns:1fr}.list li{gap:4px}.two .slot{max-width:240px}nav{padding-bottom:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.wrap.hero{display:grid;grid-template-columns:1fr 320px;gap:48px;align-items:center;padding-top:56px}
+h1 span{display:block} h1 span:first-child{font-size:clamp(48px,7vw,80px)} h1 span:last-child{font-size:clamp(38px,5.4vw,62px);color:var(--dye)}
+.frame{border:3px solid var(--ink);padding:10px;background:var(--sheet);box-shadow:10px 10px 0 #cbb6e8}
+.frame .slot{aspect-ratio:4/5}
+.versions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 32px} .version{margin-bottom:0} .slot small{padding:0 6px;overflow-wrap:anywhere;font-size:12px}
+@media(max-width:720px){.wrap.hero,.versions{grid-template-columns:minmax(0,1fr)}.frame{width:100%;max-width:300px}}
 </style></head><body>
 <header><div class="wrap"><a class="brand" href="#top"><b>MK</b>Marck Koothoor</a>
-<nav aria-label="Sections"><a href="#torso">Torso</a><a href="#about">About</a><a href="#news">News</a><a href="#designs">Designs</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a></nav></div></header>
+<nav aria-label="Sections"><a href="#redesigns">Redesigns</a><a href="#about">About</a><a href="#news">News</a><a href="#designs">Designs</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a></nav></div></header>
 <main id="top">
 <div class="wrap hero">
-<h1>Marck Koothoor</h1>
-<p class="lead">Associate Product Manager at Strider Robotics, with a background in mechanical design of quadruped robots. [Add one line on what you want to study in your MS.]</p>
+<div><h1><span>Marck</span><span>Koothoor</span></h1>
+<p class="lead">Associate Mechanical Engineer at Strider Robotics, designing quadruped robots. [Add one line on what you want to study in your MS.]</p></div>
+<div class="frame"><div class="slot"><span>Your photo<small>assets/photo (.jpg, .png or .gif)</small></span><img src="assets/photo.jpg" data-name="assets/photo" data-next="png gif" alt="Your photo" onload="this.classList.add('on')" onerror="nextType(this)"></div></div>
 </div>
 
-<section id="torso" class="wrap"><h2>Quadruped torso redesign</h2><article class="version"><h3>Version 1</h3>
+<section id="redesigns" class="wrap"><h2>Quadruped redesigns</h2><div class="versions"><article class="version"><h3>Torso version 1</h3>
 <p>[Description line 1]<br>[Description line 2]<br>[Description line 3]</p>
 <div class="compare">
-<div class="stage"><div class="old"><div class="slot"><span>Version 1 before<small>assets/v1-old (.jpg, .png or .gif)</small></span><img src="assets/v1-old.jpg" data-name="assets/v1-old" data-next="png gif" alt="Version 1 before" onload="this.classList.add('on')" onerror="nextType(this)"></div></div>
-<div class="new"><div class="slot"><span>Version 1 after<small>assets/v1-new (.jpg, .png or .gif)</small></span><img src="assets/v1-new.jpg" data-name="assets/v1-new" data-next="png gif" alt="Version 1 after" onload="this.classList.add('on')" onerror="nextType(this)"></div></div><i></i></div>
-<input type="range" min="0" max="100" value="50" aria-label="Compare version 1 before and after" oninput="this.parentNode.style.setProperty('--x',this.value+'%')">
+<div class="stage"><div class="old"><div class="slot"><span>Before<small>assets/v1-old (.jpg, .png or .gif)</small></span><img src="assets/v1-old.jpg" data-name="assets/v1-old" data-next="png gif" alt="Before" onload="this.classList.add('on')" onerror="nextType(this)"></div></div>
+<div class="new"><div class="slot"><span>After<small>assets/v1-new (.jpg, .png or .gif)</small></span><img src="assets/v1-new.jpg" data-name="assets/v1-new" data-next="png gif" alt="After" onload="this.classList.add('on')" onerror="nextType(this)"></div></div><i></i></div>
+<input type="range" min="0" max="100" value="50" aria-label="Compare Torso version 1 before and after" oninput="this.parentNode.style.setProperty('--x',this.value+'%')">
 <div class="row"><span>Before</span><span>After</span></div></div>
 <h4>Improvements</h4>
-<ul class="gains"><li>Length reduced by [10]%</li><li>Height reduced by [10]%</li><li>Breadth reduced by [10]%</li><li>Weight reduced by [10]%</li><li>IP rating: [10]</li></ul></article><article class="version"><h3>Version 2</h3>
+<ul class="gains"><li>Length reduced by [10]%</li><li>Height reduced by [10]%</li><li>Breadth reduced by [10]%</li><li>Weight reduced by [10]%</li><li>IP rating: [10]</li></ul></article><article class="version"><h3>Torso version 2</h3>
 <p>[Description line 1]<br>[Description line 2]<br>[Description line 3]</p>
 <div class="compare">
-<div class="stage"><div class="old"><div class="slot"><span>Version 2 before<small>assets/v2-old (.jpg, .png or .gif)</small></span><img src="assets/v2-old.jpg" data-name="assets/v2-old" data-next="png gif" alt="Version 2 before" onload="this.classList.add('on')" onerror="nextType(this)"></div></div>
-<div class="new"><div class="slot"><span>Version 2 after<small>assets/v2-new (.jpg, .png or .gif)</small></span><img src="assets/v2-new.jpg" data-name="assets/v2-new" data-next="png gif" alt="Version 2 after" onload="this.classList.add('on')" onerror="nextType(this)"></div></div><i></i></div>
-<input type="range" min="0" max="100" value="50" aria-label="Compare version 2 before and after" oninput="this.parentNode.style.setProperty('--x',this.value+'%')">
+<div class="stage"><div class="old"><div class="slot"><span>Before<small>assets/v2-old (.jpg, .png or .gif)</small></span><img src="assets/v2-old.jpg" data-name="assets/v2-old" data-next="png gif" alt="Before" onload="this.classList.add('on')" onerror="nextType(this)"></div></div>
+<div class="new"><div class="slot"><span>After<small>assets/v2-new (.jpg, .png or .gif)</small></span><img src="assets/v2-new.jpg" data-name="assets/v2-new" data-next="png gif" alt="After" onload="this.classList.add('on')" onerror="nextType(this)"></div></div><i></i></div>
+<input type="range" min="0" max="100" value="50" aria-label="Compare Torso version 2 before and after" oninput="this.parentNode.style.setProperty('--x',this.value+'%')">
 <div class="row"><span>Before</span><span>After</span></div></div>
 <h4>Improvements</h4>
-<ul class="gains"><li>Length reduced by [10]%</li><li>Height reduced by [10]%</li><li>Breadth reduced by [10]%</li><li>Weight reduced by [10]%</li><li>IP rating: [10]</li></ul></article><article class="version"><h3>Version 3</h3>
+<ul class="gains"><li>Length reduced by [10]%</li><li>Height reduced by [10]%</li><li>Breadth reduced by [10]%</li><li>Weight reduced by [10]%</li><li>IP rating: [10]</li></ul></article><article class="version"><h3>Torso version 3</h3>
 <p>[Description line 1]<br>[Description line 2]<br>[Description line 3]</p>
 <div class="compare">
-<div class="stage"><div class="old"><div class="slot"><span>Version 3 before<small>assets/v3-old (.jpg, .png or .gif)</small></span><img src="assets/v3-old.jpg" data-name="assets/v3-old" data-next="png gif" alt="Version 3 before" onload="this.classList.add('on')" onerror="nextType(this)"></div></div>
-<div class="new"><div class="slot"><span>Version 3 after<small>assets/v3-new (.jpg, .png or .gif)</small></span><img src="assets/v3-new.jpg" data-name="assets/v3-new" data-next="png gif" alt="Version 3 after" onload="this.classList.add('on')" onerror="nextType(this)"></div></div><i></i></div>
-<input type="range" min="0" max="100" value="50" aria-label="Compare version 3 before and after" oninput="this.parentNode.style.setProperty('--x',this.value+'%')">
+<div class="stage"><div class="old"><div class="slot"><span>Before<small>assets/v3-old (.jpg, .png or .gif)</small></span><img src="assets/v3-old.jpg" data-name="assets/v3-old" data-next="png gif" alt="Before" onload="this.classList.add('on')" onerror="nextType(this)"></div></div>
+<div class="new"><div class="slot"><span>After<small>assets/v3-new (.jpg, .png or .gif)</small></span><img src="assets/v3-new.jpg" data-name="assets/v3-new" data-next="png gif" alt="After" onload="this.classList.add('on')" onerror="nextType(this)"></div></div><i></i></div>
+<input type="range" min="0" max="100" value="50" aria-label="Compare Torso version 3 before and after" oninput="this.parentNode.style.setProperty('--x',this.value+'%')">
 <div class="row"><span>Before</span><span>After</span></div></div>
 <h4>Improvements</h4>
-<ul class="gains"><li>Length reduced by [10]%</li><li>Height reduced by [10]%</li><li>Breadth reduced by [10]%</li><li>Weight reduced by [10]%</li><li>IP rating: [10]</li></ul></article></section>
-<section id="about" class="wrap"><h2>About</h2><div class="two"><div class="slot"><span>Your photo<small>assets/photo (.jpg, .png or .gif)</small></span><img src="assets/photo.jpg" data-name="assets/photo" data-next="png gif" alt="Your photo" onload="this.classList.add('on')" onerror="nextType(this)"></div>
-<div><p>[Who you are, where you work and what you design.]</p><p style="margin-top:14px">[Why you want to do an MS, and the areas that interest you.]</p></div></div></section>
-<section id="news" class="wrap"><h2>News</h2><ul class="list"><li><time>Nov 2026</time><p>Became Associate Product Manager at Strider Robotics.</p></li><li><time>[Month Year]</time><p>[A milestone at work]</p></li><li><time>[Month Year]</time><p>[An award, course or certification]</p></li></ul></section>
+<ul class="gains"><li>Length reduced by [10]%</li><li>Height reduced by [10]%</li><li>Breadth reduced by [10]%</li><li>Weight reduced by [10]%</li><li>IP rating: [10]</li></ul></article><article class="version"><h3>Battery pack</h3>
+<p>[Description line 1]<br>[Description line 2]<br>[Description line 3]</p>
+<div class="compare">
+<div class="stage"><div class="old"><div class="slot"><span>Before<small>assets/battery-old (.jpg, .png or .gif)</small></span><img src="assets/battery-old.jpg" data-name="assets/battery-old" data-next="png gif" alt="Before" onload="this.classList.add('on')" onerror="nextType(this)"></div></div>
+<div class="new"><div class="slot"><span>After<small>assets/battery-new (.jpg, .png or .gif)</small></span><img src="assets/battery-new.jpg" data-name="assets/battery-new" data-next="png gif" alt="After" onload="this.classList.add('on')" onerror="nextType(this)"></div></div><i></i></div>
+<input type="range" min="0" max="100" value="50" aria-label="Compare Battery pack before and after" oninput="this.parentNode.style.setProperty('--x',this.value+'%')">
+<div class="row"><span>Before</span><span>After</span></div></div>
+<h4>Improvements</h4>
+<ul class="gains"><li>Length reduced by [10]%</li><li>Height reduced by [10]%</li><li>Breadth reduced by [10]%</li><li>Weight reduced by [10]%</li><li>IP rating: [10]</li></ul></article></div></section>
+<section id="about" class="wrap"><h2>About</h2><div><p>[Who you are, where you work and what you design.]</p><p style="margin-top:14px">[Why you want to do an MS, and the areas that interest you.]</p></div></div></section>
+<section id="news" class="wrap"><h2>News</h2><ul class="list"><li><time>[Month Year]</time><p>[A milestone at work]</p></li><li><time>[Month Year]</time><p>[An award, course or certification]</p></li></ul></section>
 <section id="designs" class="wrap"><h2>Designs</h2><div class="grid"><figure><div class="slot"><span>Design 1 photo<small>assets/design-1 (.jpg, .png or .gif)</small></span><img src="assets/design-1.jpg" data-name="assets/design-1" data-next="png gif" alt="Design 1 photo" onload="this.classList.add('on')" onerror="nextType(this)"></div>
 <figcaption><h3>[Design 1 name]</h3><p>[One line: what it does and what you designed.]</p></figcaption></figure><figure><div class="slot"><span>Design 2 photo<small>assets/design-2 (.jpg, .png or .gif)</small></span><img src="assets/design-2.jpg" data-name="assets/design-2" data-next="png gif" alt="Design 2 photo" onload="this.classList.add('on')" onerror="nextType(this)"></div>
 <figcaption><h3>[Design 2 name]</h3><p>[One line: what it does and what you designed.]</p></figcaption></figure><figure><div class="slot"><span>Design 3 photo<small>assets/design-3 (.jpg, .png or .gif)</small></span><img src="assets/design-3.jpg" data-name="assets/design-3" data-next="png gif" alt="Design 3 photo" onload="this.classList.add('on')" onerror="nextType(this)"></div>
@@ -104,7 +118,7 @@ figcaption{margin-top:12px} figcaption p{color:var(--muted)}
 <li><b>Skills</b><p>[CAD, simulation, manufacturing and prototyping tools]</p></li>
 <li><b>Awards</b><p>[Awards and certifications]</p></li></ul></section>
 </main>
-<footer id="contact" class="contact"><div class="wrap"><h2>Contact</h2><p>Email: <a href="mailto:marckkoothoor@gmail.com">marckkoothoor@gmail.com</a><br>LinkedIn: <a href="https://www.linkedin.com/in/marck-koothoor/">marck-koothoor</a><br>GitHub: <a href="https://github.com/marck3131">marck3131</a></p><p style="margin-top:24px"><a href="#top">Back to top</a></p></div></footer>
+<footer id="contact" class="contact"><div class="wrap"><h2>Contact</h2><p><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" role="img" aria-label="Email" style="vertical-align:-5px;margin-right:12px"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><a href="mailto:marckkoothoor@gmail.com" style="margin-right:20px">Personal</a><a href="mailto:mjkoothoor_b20@pe.vjti.ac.in" style="margin-right:20px">Institute</a><a href="mailto:marck@strider-robotics.in" style="margin-right:20px">Work</a><br>LinkedIn: <a href="https://www.linkedin.com/in/marck-koothoor/">marck-koothoor</a><br>GitHub: <a href="https://github.com/marck3131">marck3131</a></p><p style="margin-top:24px"><a href="#top">Back to top</a></p></div></footer>
 <script>
 const links=[...document.querySelectorAll('nav a')];
 const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('here',a.hash=='#'+e.target.id))}),{rootMargin:'-30% 0px -60% 0px'});
