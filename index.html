@@ -1,496 +1,111 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Marck Joseph Koothoor | Mechanical Design Engineer</title>
-<meta name="description" content="Portfolio of Marck Joseph Koothoor, Associate Mechanical Engineer at Strider Robotics. Quadruped robot mechanical design, CAD, and measurable design improvements.">
-<meta property="og:title" content="Marck Joseph Koothoor | Mechanical Design Engineer">
-<meta property="og:description" content="Mechanical design for quadruped robots at Strider Robotics.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23f6e27a'/%3E%3Ctext x='50' y='66' font-size='52' text-anchor='middle' font-family='Georgia' font-weight='700' fill='%231d1b16'%3EM%3C/text%3E%3C/svg%3E">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Marck Koothoor, mechanical designer</title>
+<script>function nextType(i){const l=i.dataset.next.split(" ").filter(Boolean);if(!l.length)return i.remove();i.dataset.next=l.slice(1).join(" ");i.src=i.dataset.name+"."+l[0]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --bg: #fbf5df;
-    --bg-soft: #fff9e8;
-    --card: #fffdf5;
-    --ink: #1d1b16;
-    --muted: #6b6553;
-    --line: #e6dcb8;
-    --accent: #c4570c;
-    --hl: #f6e27a;
-    --sage: #dfe8cf;
-    --radius: 16px;
-  }
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; scroll-padding-top: 76px; }
-  body {
-    margin: 0; background: var(--bg); color: var(--ink);
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.65;
-  }
-  h1, h2, h3, .serif { font-family: Georgia, "Times New Roman", serif; letter-spacing: -.01em; }
-  a { color: var(--accent); text-decoration: none; }
-  a:hover { text-decoration: underline; }
-  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
-  .mono { font-family: ui-monospace, Menlo, Consolas, monospace; }
-
-  /* nav */
-  .nav { position: sticky; top: 0; z-index: 20; background: rgba(251,245,223,.9); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
-  .nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 62px; }
-  .brand { font-family: Georgia, serif; font-weight: 700; color: var(--ink); font-size: 1.1rem; }
-  .brand i { font-style: normal; background: var(--hl); padding: 0 6px; border-radius: 6px; margin-right: 6px; }
-  .nav nav a { margin-left: 18px; color: var(--muted); font-size: .92rem; }
-  .nav nav a:hover { color: var(--ink); text-decoration: none; }
-  @media (max-width: 760px) { .nav nav a:not(.keep) { display: none; } }
-
-  /* hero */
-  .hero { padding: 72px 0 48px; display: grid; grid-template-columns: 1.25fr .75fr; gap: 48px; align-items: center; }
-  @media (max-width: 860px) { .hero { grid-template-columns: 1fr; padding-top: 44px; } .portrait { order: -1; max-width: 280px; } }
-  .eyebrow { font-family: ui-monospace, Menlo, monospace; font-size: .8rem; letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
-  h1 { font-size: clamp(2.2rem, 5.4vw, 3.6rem); line-height: 1.08; margin: 12px 0 18px; }
-  h1 mark { background: linear-gradient(transparent 58%, var(--hl) 58%); color: inherit; padding: 0 2px; }
-  .lead { font-size: 1.12rem; color: var(--muted); max-width: 580px; margin: 0; }
-  .btns { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
-  .btn { display: inline-block; padding: 11px 20px; border-radius: 999px; border: 1.5px solid var(--ink); color: var(--ink); font-weight: 600; font-size: .95rem; transition: transform .15s; }
-  .btn:hover { transform: translateY(-2px); text-decoration: none; }
-  .btn.solid { background: var(--ink); color: var(--bg); }
-  .role-chip { display: inline-flex; gap: 10px; align-items: center; margin-top: 30px; background: var(--card); border: 1px solid var(--line); padding: 8px 14px; border-radius: 999px; font-size: .9rem; color: var(--muted); }
-  .dot { width: 9px; height: 9px; border-radius: 50%; background: #4aa564; box-shadow: 0 0 0 4px #d7ecd9; }
-  .portrait { position: relative; aspect-ratio: 4/5; width: 100%; }
-  .portrait::before { content: ""; position: absolute; inset: 14px -14px -14px 14px; border: 2px solid var(--ink); border-radius: 22px; }
-  .portrait .frame { position: absolute; inset: 0; border-radius: 22px; overflow: hidden; background: var(--hl); display: grid; place-items: center; }
-  .portrait .frame span { font-family: Georgia, serif; font-size: 4.5rem; font-weight: 700; }
-  .portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-
-  /* sections */
-  section { padding: 72px 0; }
-  .alt { background: var(--bg-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-  .sec-head { margin-bottom: 34px; }
-  .kicker { font-family: ui-monospace, Menlo, monospace; font-size: .78rem; color: var(--accent); letter-spacing: .1em; text-transform: uppercase; }
-  h2 { font-size: clamp(1.7rem, 3.6vw, 2.4rem); margin: 6px 0 8px; line-height: 1.15; }
-  .sub { color: var(--muted); max-width: 620px; margin: 0; }
-
-  /* results tabs */
-  .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
-  .tab { font: inherit; font-size: .92rem; font-weight: 600; cursor: pointer; padding: 9px 18px; border-radius: 999px; border: 1.5px solid var(--line); background: var(--card); color: var(--muted); }
-  .tab[aria-selected="true"] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
-  .panel { display: none; }
-  .panel.on { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
-  .stat { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px 24px; }
-  .stat.big { background: var(--hl); border-color: #e2cd58; }
-  .stat .num { font-family: Georgia, serif; font-size: clamp(2.6rem, 6vw, 3.8rem); font-weight: 700; line-height: 1; }
-  .stat .lbl { margin: 10px 0 4px; font-weight: 600; }
-  .stat .ctx { font-size: .9rem; color: var(--muted); }
-  .stat.big .ctx { color: #4b4420; }
-
-  /* projects */
-  .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 22px; }
-  .proj { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; transition: transform .2s, box-shadow .2s; }
-  .proj:hover { transform: translateY(-4px); box-shadow: 0 14px 30px -18px rgba(60,45,0,.45); }
-  .ph { aspect-ratio: 16/10; background: repeating-linear-gradient(135deg, #f3ebc9 0 12px, #faf3d6 12px 24px); display: grid; place-items: center; color: var(--muted); font-size: .85rem; position: relative; }
-  .ph img, .ph video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
-  .proj .body { padding: 20px 22px 22px; }
-  .yr { font-family: ui-monospace, monospace; font-size: .76rem; color: var(--accent); letter-spacing: .08em; text-transform: uppercase; }
-  .proj h3 { margin: 6px 0 8px; font-size: 1.25rem; }
-  .proj p { margin: 0 0 14px; color: var(--muted); font-size: .95rem; }
-  .res { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
-  .res b { background: var(--sage); border-radius: 8px; padding: 3px 10px; font-size: .85rem; }
-  .tags { display: flex; flex-wrap: wrap; gap: 6px; }
-  .tag { font-family: ui-monospace, monospace; font-size: .74rem; padding: 3px 9px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); background: var(--bg-soft); }
-
-  /* gallery */
-  .gallery { columns: 3 260px; column-gap: 18px; }
-  .shot { break-inside: avoid; margin: 0 0 18px; border-radius: var(--radius); overflow: hidden; background: var(--card); border: 1px solid var(--line); }
-  .shot .ph { aspect-ratio: 4/3; }
-  .shot.tall .ph { aspect-ratio: 3/4; }
-  .shot.wide .ph { aspect-ratio: 16/9; }
-  .shot img { cursor: zoom-in; }
-  .shot figcaption { padding: 12px 16px; font-size: .88rem; color: var(--muted); }
-  .shot figcaption b { color: var(--ink); display: block; }
-  .lightbox { position: fixed; inset: 0; background: rgba(29,27,22,.88); display: none; place-items: center; z-index: 50; padding: 24px; cursor: zoom-out; }
-  .lightbox.on { display: grid; }
-  .lightbox img { max-width: 100%; max-height: 90vh; border-radius: 12px; }
-
-  /* timeline */
-  .timeline { position: relative; margin: 0; padding: 0 0 0 30px; list-style: none; }
-  .timeline::before { content: ""; position: absolute; left: 7px; top: 6px; bottom: 6px; width: 2px; background: var(--line); }
-  .tl { position: relative; padding: 0 0 34px; }
-  .tl::before { content: ""; position: absolute; left: -30px; top: 6px; width: 16px; height: 16px; border-radius: 50%; background: var(--bg); border: 3px solid var(--ink); }
-  .tl.work::before { background: var(--hl); }
-  .tl.now::before { background: var(--accent); border-color: var(--accent); box-shadow: 0 0 0 5px #f3d3b8; }
-  .tl .when { font-family: ui-monospace, monospace; font-size: .8rem; color: var(--accent); letter-spacing: .06em; text-transform: uppercase; }
-  .tl h3 { margin: 4px 0 2px; font-size: 1.2rem; }
-  .tl .where { color: var(--muted); font-size: .93rem; }
-  .tl p { margin: 8px 0 0; max-width: 640px; color: var(--muted); font-size: .95rem; }
-  .badge { display: inline-block; font-size: .7rem; background: var(--ink); color: var(--bg); padding: 2px 9px; border-radius: 999px; margin-left: 8px; vertical-align: middle; font-family: system-ui, sans-serif; letter-spacing: .04em; }
-
-  /* featured in */
-  .press { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
-  .pr { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; display: block; color: var(--ink); transition: transform .2s; }
-  .pr:hover { transform: translateY(-3px); text-decoration: none; }
-  .pr .outlet { font-family: Georgia, serif; font-weight: 700; font-size: 1.2rem; }
-  .pr .date { font-size: .78rem; color: var(--muted); font-family: ui-monospace, monospace; margin: 2px 0 10px; }
-  .pr p { margin: 0 0 10px; color: var(--muted); font-size: .94rem; }
-  .pr .go { font-size: .88rem; color: var(--accent); font-weight: 600; }
-
-  /* contact */
-  .contact-card { background: var(--ink); color: var(--bg); border-radius: 26px; padding: clamp(32px, 6vw, 60px); }
-  .contact-card h2 { color: var(--bg); margin-top: 0; }
-  .contact-card p { color: #d9d2b8; max-width: 520px; }
-  .contact-card a.mail { display: inline-block; margin: 14px 0 22px; font-family: Georgia, serif; font-size: clamp(1.3rem, 3.4vw, 2rem); color: var(--hl); border-bottom: 2px solid var(--hl); }
-  .contact-card a.mail:hover { text-decoration: none; }
-  .links { display: flex; flex-wrap: wrap; gap: 10px; }
-  .links a { color: var(--bg); border: 1px solid #5a5440; padding: 8px 16px; border-radius: 999px; font-size: .92rem; }
-  .links a:hover { background: var(--hl); color: var(--ink); text-decoration: none; }
-
-  footer { padding: 30px 0 54px; color: var(--muted); font-size: .85rem; }
-
-  /* reveal on scroll (only when JS is on) */
-  .js .rv { opacity: 0; transform: translateY(18px); transition: opacity .6s, transform .6s; }
-  .js .rv.in { opacity: 1; transform: none; }
-  @media (prefers-reduced-motion: reduce) { .js .rv { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
-</style>
-<script>document.documentElement.classList.add('js');</script>
-</head>
-<body>
-
-<header class="nav">
-  <div class="wrap">
-    <a class="brand" href="#top"><i>M</i>Marck Joseph Koothoor</a>
-    <nav>
-      <a href="#results">Results</a>
-      <a href="#projects">Projects</a>
-      <a href="#gallery">Designs</a>
-      <a href="#journey">Journey</a>
-      <a href="#featured">Featured</a>
-      <a class="keep" href="#contact">Contact</a>
-    </nav>
-  </div>
-</header>
-
+:root{--paper:#eef1f3;--sheet:#fff;--ink:#16202b;--muted:#55636f;--line:#c9d1d8;--dye:#1f45a8}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 Archivo,system-ui,sans-serif}
+a{color:var(--dye)} :focus-visible{outline:3px solid var(--dye);outline-offset:3px}
+.wrap{width:100%;max-width:1080px;margin:auto;padding:0 24px}
+header{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--line);z-index:5}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:68px;flex-wrap:wrap}
+.brand{display:flex;gap:12px;align-items:center;color:var(--ink);text-decoration:none;font-weight:600}
+.brand b{background:var(--dye);color:#fff;width:38px;height:38px;display:grid;place-items:center;font-stretch:125%;clip-path:polygon(0 0,75% 0,100% 25%,100% 100%,0 100%)}
+nav{display:flex;gap:4px;overflow-x:auto;max-width:100%;min-width:0}
+nav a{color:var(--muted);text-decoration:none;padding:7px 13px;border-radius:99px;white-space:nowrap;font-size:15px}
+nav a:hover,nav a.here{background:#dbe1e8;color:var(--ink)}
+h1{overflow-wrap:anywhere;font-size:clamp(38px,8.5vw,104px);line-height:.98;font-stretch:125%;font-weight:750;letter-spacing:-.02em}
+h2{font-size:32px;font-stretch:118%;line-height:1.15;margin-bottom:28px}
+h3{font-size:19px;line-height:1.3}
+.wrap.hero{padding-top:72px;padding-bottom:40px}
+.lead{font-size:21px;max-width:56ch;margin:20px 0 36px;color:var(--muted)}
+section.wrap{padding-top:72px;padding-bottom:8px}
+.slot{position:relative;aspect-ratio:4/3;background:var(--sheet);border:1.5px dashed var(--line);display:grid;place-items:center;text-align:center;color:var(--muted);overflow:hidden}
+.slot small{display:block;font-size:13px}
+.slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:var(--sheet);opacity:0}
+.slot img.on{opacity:1}
+.version{margin-bottom:64px} .version .compare{margin-top:16px} h4{margin:20px 0 6px;font-size:17px} .gains{list-style:disc;padding-left:20px}
+.compare{--x:50%}
+.stage{position:relative}
+.compare .slot{aspect-ratio:16/9} .compare .new .slot{aspect-ratio:auto}
+.compare .new{position:absolute;inset:0;clip-path:inset(0 0 0 var(--x))}
+.compare .new .slot{background:#e3e9f6;height:100%} .compare .new img{background:#e3e9f6}
+.compare .old span{margin-right:50%} .compare .new span{margin-left:50%}
+.compare i{position:absolute;top:0;bottom:0;left:var(--x);width:3px;margin-left:-1.5px;background:var(--dye)}
+.compare input{display:block;width:100%;margin-top:14px;accent-color:var(--dye)}
+.row{display:flex;justify-content:space-between;font-weight:600}
+.two{display:grid;grid-template-columns:260px 1fr;gap:40px}
+.two .slot{aspect-ratio:1} p{max-width:68ch}
+ul{list-style:none;padding:0}
+.list li{display:grid;grid-template-columns:180px 1fr;gap:24px;padding:18px 0;border-top:1px solid var(--line)}
+time{color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:40px 28px}
+figcaption{margin-top:12px} figcaption p{color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cards article{background:var(--sheet);padding:22px;border-top:4px solid var(--dye)}
+.contact{background:var(--dye);color:#fff;margin-top:80px;padding:56px 0}
+.contact a{color:#fff} .contact :focus-visible{outline-color:#fff}
+@media(max-width:720px){.two,.grid,.cards,.list li{grid-template-columns:1fr}.list li{gap:4px}.two .slot{max-width:240px}nav{padding-bottom:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<header><div class="wrap"><a class="brand" href="#top"><b>MK</b>Marck Koothoor</a>
+<nav aria-label="Sections"><a href="#torso">Torso</a><a href="#about">About</a><a href="#news">News</a><a href="#designs">Designs</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a></nav></div></header>
 <main id="top">
-
-<!-- ================= HERO ================= -->
 <div class="wrap hero">
-  <div>
-    <div class="eyebrow">Mechanical Design Engineer · Robotics</div>
-    <h1>I turn tough robot problems into <mark>lighter, stronger</mark> parts.</h1>
-    <p class="lead">I design mechanisms and structures for quadruped robots at Strider Robotics, from first concept sketches through CAD, analysis, prototypes and production drawings. [Add one personal line: what you enjoy most about this work.]</p>
-    <div class="btns">
-      <a class="btn solid" href="#projects">See my work</a>
-      <a class="btn" href="resume.pdf">Download résumé</a>
-      <a class="btn" href="#contact">Contact me</a>
-    </div>
-    <div class="role-chip"><span class="dot"></span>Associate Mechanical Engineer · Strider Robotics · since Jan 2025</div>
-  </div>
-  <div class="portrait">
-    <div class="frame"><span>MK</span>
-      <!-- Put your photo at assets/profile.jpg. If the file is missing, the initials above are shown. -->
-      <img src="assets/profile.jpg" alt="Portrait of Marck Joseph Koothoor" onerror="this.remove()">
-    </div>
-  </div>
+<h1>Marck Koothoor</h1>
+<p class="lead">Mechanical design engineer designing quadruped robots at Strider Robotics. [Add one line on what you want to study in your MS.]</p>
 </div>
 
-<!-- ================= RESULTS ================= -->
-<section id="results" class="alt">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <div class="kicker">Impact in numbers</div>
-      <h2>Design improvements that can be measured</h2>
-      <p class="sub">Replace every placeholder with a real, verified figure and name the part it came from. Only publish numbers your employer has cleared.</p>
-    </div>
-
-    <div class="tabs rv" role="tablist" aria-label="Result categories">
-      <button class="tab" role="tab" aria-selected="true"  data-t="weight">Weight reduction</button>
-      <button class="tab" role="tab" aria-selected="false" data-t="eff">Efficiency</button>
-      <button class="tab" role="tab" aria-selected="false" data-t="strength">Strength &amp; stiffness</button>
-      <button class="tab" role="tab" aria-selected="false" data-t="build">Cost &amp; assembly</button>
-    </div>
-
-    <div class="panel on rv" id="p-weight">
-      <div class="stat big"><div class="num">−[XX]%</div><div class="lbl">Leg assembly mass</div><div class="ctx">[Before kg → after kg]. How: [topology optimisation, pockets, material change].</div></div>
-      <div class="stat"><div class="num">−[XX]%</div><div class="lbl">Body frame mass</div><div class="ctx">[Short context line]</div></div>
-      <div class="stat"><div class="num">−[XX] g</div><div class="lbl">Per joint actuator housing</div><div class="ctx">[Short context line]</div></div>
-    </div>
-
-    <div class="panel" id="p-eff">
-      <div class="stat big"><div class="num">+[XX]%</div><div class="lbl">Transmission efficiency</div><div class="ctx">[What changed: bearings, gear layout, friction reduction].</div></div>
-      <div class="stat"><div class="num">−[XX]%</div><div class="lbl">Power draw at standing</div><div class="ctx">[Short context line]</div></div>
-      <div class="stat"><div class="num">+[XX]%</div><div class="lbl">Runtime per battery charge</div><div class="ctx">[Short context line]</div></div>
-    </div>
-
-    <div class="panel" id="p-strength">
-      <div class="stat big"><div class="num">+[XX]%</div><div class="lbl">Stiffness-to-weight ratio</div><div class="ctx">[FEA or test method used to confirm it].</div></div>
-      <div class="stat"><div class="num">[X.X]×</div><div class="lbl">Safety factor at landing load</div><div class="ctx">[Load case: e.g., drop from X cm]</div></div>
-      <div class="stat"><div class="num">−[XX]%</div><div class="lbl">Peak stress at critical fillet</div><div class="ctx">[Short context line]</div></div>
-    </div>
-
-    <div class="panel" id="p-build">
-      <div class="stat big"><div class="num">−[XX]</div><div class="lbl">Parts removed from assembly</div><div class="ctx">[Part count before → after, via consolidation].</div></div>
-      <div class="stat"><div class="num">−[XX]%</div><div class="lbl">Assembly time</div><div class="ctx">[Short context line]</div></div>
-      <div class="stat"><div class="num">−[XX]%</div><div class="lbl">Unit manufacturing cost</div><div class="ctx">[Short context line]</div></div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= PROJECTS ================= -->
-<section id="projects">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <div class="kicker">One project, every year</div>
-      <h2>Projects from college to Strider Robotics</h2>
-      <p class="sub">For each: what the problem was, what you designed, and the result.</p>
-    </div>
-    <div class="projects">
-
-      <article class="proj rv">
-        <div class="ph">Image or video: Year 2 project
-          <!-- <img src="assets/year2.jpg" alt="Year 2 project render"> -->
-        </div>
-        <div class="body">
-          <div class="yr">Year 2 · 20XX</div>
-          <h3>[Project title]</h3>
-          <p>[Two sentences: the problem, and what you designed or built.]</p>
-          <div class="res"><b>[−XX% weight]</b><b>[Result 2]</b></div>
-          <div class="tags"><span class="tag">SolidWorks</span><span class="tag">[Tool]</span></div>
-        </div>
-      </article>
-
-      <article class="proj rv">
-        <div class="ph">Image or video: Year 3 project</div>
-        <div class="body">
-          <div class="yr">Year 3 · 20XX</div>
-          <h3>[Project title]</h3>
-          <p>[Two sentences: the problem, and what you designed or built.]</p>
-          <div class="res"><b>[Result 1]</b><b>[Result 2]</b></div>
-          <div class="tags"><span class="tag">[Tool]</span><span class="tag">[Tool]</span></div>
-        </div>
-      </article>
-
-      <article class="proj rv">
-        <div class="ph">Image or video: Year 4 / final-year project</div>
-        <div class="body">
-          <div class="yr">Year 4 · 20XX</div>
-          <h3>[Project title]</h3>
-          <p>[Two sentences: the problem, and what you designed or built.]</p>
-          <div class="res"><b>[Result 1]</b><b>[Result 2]</b></div>
-          <div class="tags"><span class="tag">[Tool]</span><span class="tag">[Tool]</span></div>
-        </div>
-      </article>
-
-      <article class="proj rv">
-        <div class="ph">Render: your public-approved Strider project</div>
-        <div class="body">
-          <div class="yr">2025 · Strider Robotics</div>
-          <h3>[Project title: e.g., Quadruped leg redesign]</h3>
-          <p>[Two sentences. Keep it within what your company allows you to share.]</p>
-          <div class="res"><b>[−XX% mass]</b><b>[+XX% stiffness]</b></div>
-          <div class="tags"><span class="tag">CAD</span><span class="tag">FEA</span><span class="tag">DFM</span></div>
-        </div>
-      </article>
-
-    </div>
-  </div>
-</section>
-
-<!-- ================= GALLERY ================= -->
-<section id="gallery" class="alt">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <div class="kicker">Exploded views</div>
-      <h2>Designs, taken apart</h2>
-      <p class="sub">A few exploded views and short clips of the assemblies. Click an image to enlarge it.</p>
-    </div>
-    <div class="gallery">
-
-      <figure class="shot rv">
-        <div class="ph">Exploded view 1
-          <!-- <img src="assets/exploded-1.jpg" alt="Exploded view of leg assembly"> -->
-        </div>
-        <figcaption><b>[Leg assembly, exploded]</b>[One line on what the viewer is looking at.]</figcaption>
-      </figure>
-
-      <figure class="shot tall rv">
-        <div class="ph">Video: assembly animation
-          <!-- <video src="assets/assembly.mp4" controls muted loop playsinline preload="metadata"></video> -->
-        </div>
-        <figcaption><b>[Actuator housing: assembly sequence]</b>[Short note]</figcaption>
-      </figure>
-
-      <figure class="shot wide rv">
-        <div class="ph">Exploded view 2</div>
-        <figcaption><b>[Body frame, exploded]</b>[Short note]</figcaption>
-      </figure>
-
-      <figure class="shot rv">
-        <div class="ph">Section view or FEA plot</div>
-        <figcaption><b>[Section view]</b>[Short note]</figcaption>
-      </figure>
-
-      <figure class="shot wide rv">
-        <div class="ph">Photo: machined prototype</div>
-        <figcaption><b>[Prototype photo]</b>[Short note]</figcaption>
-      </figure>
-
-      <figure class="shot tall rv">
-        <div class="ph">Exploded view 3</div>
-        <figcaption><b>[Foot or ankle joint]</b>[Short note]</figcaption>
-      </figure>
-
-    </div>
-  </div>
-</section>
-
-<!-- ================= JOURNEY ================= -->
-<section id="journey">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <div class="kicker">Timeline</div>
-      <h2>From first year to now</h2>
-      <p class="sub">Yellow dots mark roles; the orange dot is where I am today.</p>
-    </div>
-    <ol class="timeline">
-
-      <li class="tl rv">
-        <div class="when">Year 1 · 20XX</div>
-        <h3>Started B.E. / B.Tech in Mechanical Engineering</h3>
-        <div class="where">[College name], [City]</div>
-        <p>[What got you into mechanical design: a first CAD course, a robotics club, a build you did.]</p>
-      </li>
-
-      <li class="tl rv">
-        <div class="when">Year 2 · 20XX</div>
-        <h3>[Year 2 project title]</h3>
-        <div class="where">[College or club]</div>
-        <p>[One line on the project and what you learned.]</p>
-      </li>
-
-      <li class="tl work rv">
-        <div class="when">Jun 2023 – Dec 2023</div>
-        <h3>Research Intern</h3>
-        <div class="where">[Organisation / lab]</div>
-        <p>[One or two lines on what you worked on and designed.]</p>
-      </li>
-
-      <li class="tl rv">
-        <div class="when">Year 3 · 20XX</div>
-        <h3>[Year 3 project title]</h3>
-        <div class="where">[College or club]</div>
-        <p>[One line on the project and what you learned.]</p>
-      </li>
-
-      <li class="tl rv">
-        <div class="when">Year 4 · 20XX</div>
-        <h3>[Year 4 / final-year project title]</h3>
-        <div class="where">[College]</div>
-        <p>[One line on the project and what you learned.]</p>
-      </li>
-
-      <li class="tl work rv">
-        <div class="when">Aug 2024 – Dec 2024</div>
-        <h3>Research Associate</h3>
-        <div class="where">[Organisation / lab]</div>
-        <p>[One or two lines on what you worked on and designed.]</p>
-      </li>
-
-      <li class="tl work now rv">
-        <div class="when">Jan 2025 – Present</div>
-        <h3>Associate Mechanical Engineer <span class="badge">CURRENT</span></h3>
-        <div class="where">Strider Robotics</div>
-        <p>Mechanical design for quadruped robots: CAD, analysis, prototyping, and release to manufacturing. [Add your main responsibilities.]</p>
-      </li>
-
-    </ol>
-  </div>
-</section>
-
-<!-- ================= FEATURED ================= -->
-<section id="featured" class="alt">
-  <div class="wrap">
-    <div class="sec-head rv">
-      <div class="kicker">In the media</div>
-      <h2>Featured in</h2>
-      <p class="sub">Press, interviews and features that mention the robot or your work. Delete any card you don't need.</p>
-    </div>
-    <div class="press">
-      <a class="pr rv" href="#" target="_blank" rel="noopener">
-        <div class="outlet">[Outlet name]</div>
-        <div class="date">[MMM YYYY]</div>
-        <p>[Headline or one-line summary in your own words.]</p>
-        <span class="go">Read the article →</span>
-      </a>
-      <a class="pr rv" href="#" target="_blank" rel="noopener">
-        <div class="outlet">[Outlet name]</div>
-        <div class="date">[MMM YYYY]</div>
-        <p>[Headline or one-line summary in your own words.]</p>
-        <span class="go">Read the article →</span>
-      </a>
-      <a class="pr rv" href="#" target="_blank" rel="noopener">
-        <div class="outlet">[Outlet / TV / YouTube]</div>
-        <div class="date">[MMM YYYY]</div>
-        <p>[Headline or one-line summary in your own words.]</p>
-        <span class="go">Watch / read →</span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- ================= CONTACT ================= -->
-<section id="contact">
-  <div class="wrap">
-    <div class="contact-card rv">
-      <div class="kicker" style="color:var(--hl)">Contact</div>
-      <h2>Let's build something that walks.</h2>
-      <p>Happy to talk about robot design, collaborations, or opportunities.</p>
-      <a class="mail" href="mailto:you@example.com">you@example.com</a>
-      <div class="links">
-        <a href="https://www.linkedin.com/in/your-handle" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="https://github.com/your-username" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://grabcad.com/your-handle" target="_blank" rel="noopener">GrabCAD</a>
-        <a href="resume.pdf">Résumé (PDF)</a>
-      </div>
-    </div>
-  </div>
-</section>
-
+<section id="torso" class="wrap"><h2>Quadruped torso redesign</h2><article class="version"><h3>Version 1</h3>
+<p>[Description line 1]<br>[Description line 2]<br>[Description line 3]</p>
+<div class="compare">
+<div class="stage"><div class="old"><div class="slot"><span>Version 1 before<small>assets/v1-old (.jpg, .png or .gif)</small></span><img src="assets/v1-old.jpg" data-name="assets/v1-old" data-next="png gif" alt="Version 1 before" onload="this.classList.add('on')" onerror="nextType(this)"></div></div>
+<div class="new"><div class="slot"><span>Version 1 after<small>assets/v1-new (.jpg, .png or .gif)</small></span><img src="assets/v1-new.jpg" data-name="assets/v1-new" data-next="png gif" alt="Version 1 after" onload="this.classList.add('on')" onerror="nextType(this)"></div></div><i></i></div>
+<input type="range" min="0" max="100" value="50" aria-label="Compare version 1 before and after" oninput="this.parentNode.style.setProperty('--x',this.value+'%')">
+<div class="row"><span>Before</span><span>After</span></div></div>
+<h4>Improvements</h4>
+<ul class="gains"><li>[Improvement 1]</li><li>[Improvement 2]</li><li>[Improvement 3]</li></ul></article><article class="version"><h3>Version 2</h3>
+<p>[Description line 1]<br>[Description line 2]<br>[Description line 3]</p>
+<div class="compare">
+<div class="stage"><div class="old"><div class="slot"><span>Version 2 before<small>assets/v2-old (.jpg, .png or .gif)</small></span><img src="assets/v2-old.jpg" data-name="assets/v2-old" data-next="png gif" alt="Version 2 before" onload="this.classList.add('on')" onerror="nextType(this)"></div></div>
+<div class="new"><div class="slot"><span>Version 2 after<small>assets/v2-new (.jpg, .png or .gif)</small></span><img src="assets/v2-new.jpg" data-name="assets/v2-new" data-next="png gif" alt="Version 2 after" onload="this.classList.add('on')" onerror="nextType(this)"></div></div><i></i></div>
+<input type="range" min="0" max="100" value="50" aria-label="Compare version 2 before and after" oninput="this.parentNode.style.setProperty('--x',this.value+'%')">
+<div class="row"><span>Before</span><span>After</span></div></div>
+<h4>Improvements</h4>
+<ul class="gains"><li>[Improvement 1]</li><li>[Improvement 2]</li><li>[Improvement 3]</li></ul></article><article class="version"><h3>Version 3</h3>
+<p>[Description line 1]<br>[Description line 2]<br>[Description line 3]</p>
+<div class="compare">
+<div class="stage"><div class="old"><div class="slot"><span>Version 3 before<small>assets/v3-old (.jpg, .png or .gif)</small></span><img src="assets/v3-old.jpg" data-name="assets/v3-old" data-next="png gif" alt="Version 3 before" onload="this.classList.add('on')" onerror="nextType(this)"></div></div>
+<div class="new"><div class="slot"><span>Version 3 after<small>assets/v3-new (.jpg, .png or .gif)</small></span><img src="assets/v3-new.jpg" data-name="assets/v3-new" data-next="png gif" alt="Version 3 after" onload="this.classList.add('on')" onerror="nextType(this)"></div></div><i></i></div>
+<input type="range" min="0" max="100" value="50" aria-label="Compare version 3 before and after" oninput="this.parentNode.style.setProperty('--x',this.value+'%')">
+<div class="row"><span>Before</span><span>After</span></div></div>
+<h4>Improvements</h4>
+<ul class="gains"><li>[Improvement 1]</li><li>[Improvement 2]</li><li>[Improvement 3]</li></ul></article></section>
+<section id="about" class="wrap"><h2>About</h2><div class="two"><div class="slot"><span>Your photo<small>assets/photo (.jpg, .png or .gif)</small></span><img src="assets/photo.jpg" data-name="assets/photo" data-next="png gif" alt="Your photo" onload="this.classList.add('on')" onerror="nextType(this)"></div>
+<div><p>[Who you are, where you work and what you design.]</p><p style="margin-top:14px">[Why you want to do an MS, and the areas that interest you.]</p></div></div></section>
+<section id="news" class="wrap"><h2>News</h2><ul class="list"><li><time>[Month Year]</time><p>[Latest update, such as a finished prototype]</p></li><li><time>[Month Year]</time><p>[A milestone at work]</p></li><li><time>[Month Year]</time><p>[An award, course or certification]</p></li></ul></section>
+<section id="designs" class="wrap"><h2>Designs</h2><div class="grid"><figure><div class="slot"><span>Design 1 photo<small>assets/design-1 (.jpg, .png or .gif)</small></span><img src="assets/design-1.jpg" data-name="assets/design-1" data-next="png gif" alt="Design 1 photo" onload="this.classList.add('on')" onerror="nextType(this)"></div>
+<figcaption><h3>[Design 1 name]</h3><p>[One line: what it does and what you designed.]</p></figcaption></figure><figure><div class="slot"><span>Design 2 photo<small>assets/design-2 (.jpg, .png or .gif)</small></span><img src="assets/design-2.jpg" data-name="assets/design-2" data-next="png gif" alt="Design 2 photo" onload="this.classList.add('on')" onerror="nextType(this)"></div>
+<figcaption><h3>[Design 2 name]</h3><p>[One line: what it does and what you designed.]</p></figcaption></figure><figure><div class="slot"><span>Design 3 photo<small>assets/design-3 (.jpg, .png or .gif)</small></span><img src="assets/design-3.jpg" data-name="assets/design-3" data-next="png gif" alt="Design 3 photo" onload="this.classList.add('on')" onerror="nextType(this)"></div>
+<figcaption><h3>[Design 3 name]</h3><p>[One line: what it does and what you designed.]</p></figcaption></figure><figure><div class="slot"><span>Design 4 photo<small>assets/design-4 (.jpg, .png or .gif)</small></span><img src="assets/design-4.jpg" data-name="assets/design-4" data-next="png gif" alt="Design 4 photo" onload="this.classList.add('on')" onerror="nextType(this)"></div>
+<figcaption><h3>[Design 4 name]</h3><p>[One line: what it does and what you designed.]</p></figcaption></figure></div></section>
+<section id="experience" class="wrap"><h2>Experience</h2><ul class="list">
+<li><time>Jan 2025 to present</time><div><h3>Associate Mechanical Engineer, Strider Robotics</h3><p>Mechanical design for quadruped robots: CAD, analysis, prototyping and release to manufacturing.</p></div></li>
+<li><time>Aug 2024 to Dec 2024</time><div><h3>Research Associate, [Organisation]</h3><p>[What you worked on and designed.]</p></div></li>
+<li><time>Jun 2023 to Dec 2023</time><div><h3>Research Intern, [Organisation]</h3><p>[What you worked on and designed.]</p></div></li></ul></section>
+<section id="projects" class="wrap"><h2>Projects</h2><div class="cards"><article><h3>[Project 1]</h3><p>[Problem, your approach and the result.]</p></article><article><h3>[Project 2]</h3><p>[Problem, your approach and the result.]</p></article><article><h3>[Project 3]</h3><p>[Problem, your approach and the result.]</p></article></div></section>
+<section id="background" class="wrap"><h2>Background</h2><ul class="list">
+<li><b>Education</b><p>[Degree, college, years, GPA]</p></li>
+<li><b>Skills</b><p>[CAD, simulation, manufacturing and prototyping tools]</p></li>
+<li><b>Awards</b><p>[Awards and certifications]</p></li></ul></section>
 </main>
-
-<footer>
-  <div class="wrap">© <span id="yr"></span> Marck Joseph Koothoor. Views are my own and do not represent Strider Robotics.</div>
-</footer>
-
-<div class="lightbox" id="lb" aria-hidden="true"><img alt=""></div>
-
+<footer id="contact" class="contact"><div class="wrap"><h2>Contact</h2><p>Email: [your email]<br>LinkedIn: [your profile link]<br>GitHub: [your username]</p><p style="margin-top:24px"><a href="#top">Back to top</a></p></div></footer>
 <script>
-  document.getElementById('yr').textContent = new Date().getFullYear();
-
-  // Tabs for the results section
-  document.querySelectorAll('.tab').forEach(function (btn) {
-    btn.addEventListener('click', function () {
-      document.querySelectorAll('.tab').forEach(function (b) { b.setAttribute('aria-selected', 'false'); });
-      document.querySelectorAll('.panel').forEach(function (p) { p.classList.remove('on'); });
-      btn.setAttribute('aria-selected', 'true');
-      document.getElementById('p-' + btn.dataset.t).classList.add('on');
-    });
-  });
-
-  // Reveal on scroll
-  var items = document.querySelectorAll('.rv');
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-    }, { threshold: 0.08 });
-    items.forEach(function (el) { io.observe(el); });
-  } else {
-    items.forEach(function (el) { el.classList.add('in'); });
-  }
-
-  // Simple lightbox for gallery images
-  var lb = document.getElementById('lb'), lbImg = lb.querySelector('img');
-  document.querySelectorAll('.shot img').forEach(function (img) {
-    img.addEventListener('click', function () { lbImg.src = img.src; lbImg.alt = img.alt; lb.classList.add('on'); });
-  });
-  lb.addEventListener('click', function () { lb.classList.remove('on'); });
-  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') lb.classList.remove('on'); });
-</script>
-</body>
-</html>
+const links=[...document.querySelectorAll('nav a')];
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('here',a.hash=='#'+e.target.id))}),{rootMargin:'-30% 0px -60% 0px'});
+document.querySelectorAll('section,footer').forEach(s=>spy.observe(s));
+</script></body></html>
