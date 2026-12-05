@@ -64,6 +64,8 @@ h1 span{display:block} h1 span:first-child{font-size:clamp(48px,7vw,80px)} h1 sp
 header .wrap{padding-top:10px;padding-bottom:6px}
 @media(max-width:900px){nav{flex-wrap:wrap}}
 @media(max-width:560px){nav{flex-wrap:nowrap}}
+.head{display:flex;justify-content:space-between;align-items:center;gap:16px}
+.robot{flex:none;width:150px} .robot .slot small{display:none} .robot .slot{font-size:14px}
 </style></head><body>
 <header><div class="wrap"><a class="brand" href="#top"><svg width="46" height="46" viewBox="0 0 48 48" aria-hidden="true"><polygon points="43.50,24.00 47.42,25.90 47.00,28.82 42.70,29.52 41.57,32.46 44.28,35.87 42.63,38.32 38.45,37.09 36.16,39.25 37.12,43.50 34.57,44.99 31.34,42.07 28.34,43.01 27.36,47.26 24.42,47.50 22.78,43.46 19.66,43.01 16.94,46.41 14.19,45.35 14.45,41.00 11.84,39.25 7.91,41.13 5.89,38.98 8.02,35.18 6.43,32.46 2.07,32.45 1.19,29.64 4.75,27.14 4.50,24.00 0.58,22.10 1.00,19.18 5.30,18.48 6.43,15.54 3.72,12.13 5.37,9.68 9.55,10.91 11.84,8.75 10.88,4.50 13.43,3.01 16.66,5.93 19.66,4.99 20.64,0.74 23.58,0.50 25.22,4.54 28.34,4.99 31.06,1.59 33.81,2.65 33.55,7.00 36.16,8.75 40.09,6.87 42.11,9.02 39.98,12.82 41.57,15.54 45.93,15.55 46.81,18.36 43.25,20.86" fill="#7c5cb8"/><circle cx="24" cy="24" r="15" fill="#fffdf2"/><text x="24" y="28.5" text-anchor="middle" font-size="13" font-weight="800" fill="#17141c">MK</text></svg>Marck Koothoor</a>
 <nav aria-label="Sections"><a href="#work">Work</a><a href="#about">About</a><a href="#news">News</a><a href="#designs">Designs</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a></nav></div></header>
@@ -74,32 +76,32 @@ header .wrap{padding-top:10px;padding-bottom:6px}
 <div class="frame"><div class="slot"><span>Your photo<small>assets/photo (.jpg, .png or .gif)</small></span><img src="assets/photo.jpg" data-name="assets/photo" data-next="png gif" alt="Your photo" onload="this.classList.add('on')" onerror="nextType(this)"></div></div>
 </div>
 
-<section id="work" class="wrap"><h2>Quadruped redesigns</h2><div class="versions"><article class="version"><h3>Torso version 1</h3>
-<p>[Description line 1]<br>[Description line 2]<br>[Description line 3]</p>
+<section id="work" class="wrap"><h2>Quadruped versions</h2><div class="versions"><article class="version"><div class="head"><div><h3>Torso version 1</h3><p>[One-line description]</p></div>
+<div class="robot"><div class="slot"><span>Full robot<small>assets/v1-robot (.jpg, .png or .gif)</small></span><img src="assets/v1-robot.jpg" data-name="assets/v1-robot" data-next="png gif" alt="Full robot" onload="this.classList.add('on')" onerror="nextType(this)"></div></div></div>
 <div class="compare">
 <div class="stage"><div class="old"><div class="slot"><span>Before<small>assets/v1-old (.jpg, .png or .gif)</small></span><img src="assets/v1-old.jpg" data-name="assets/v1-old" data-next="png gif" alt="Before" onload="this.classList.add('on')" onerror="nextType(this)"></div></div>
 <div class="new"><div class="slot"><span>After<small>assets/v1-new (.jpg, .png or .gif)</small></span><img src="assets/v1-new.jpg" data-name="assets/v1-new" data-next="png gif" alt="After" onload="this.classList.add('on')" onerror="nextType(this)"></div></div><i></i></div>
 <input type="range" min="0" max="100" value="50" aria-label="Compare Torso version 1 before and after" oninput="this.parentNode.style.setProperty('--x',this.value+'%')">
 <div class="row"><span>Before</span><span>After</span></div></div>
 <h4>Improvements</h4>
-<ul class="gains"><li>Length reduced by [10]%</li><li>Height reduced by [10]%</li><li>Breadth reduced by [10]%</li><li>Weight reduced by [10]%</li><li>IP rating: [10]</li></ul></article><article class="version"><h3>Torso version 2</h3>
-<p>[Description line 1]<br>[Description line 2]<br>[Description line 3]</p>
+<ul class="gains"><li>Length reduced by [10]%</li><li>Height reduced by [10]%</li><li>Breadth reduced by [10]%</li><li>Weight reduced by [10]%</li><li>IP rating: [10]</li></ul></article><article class="version"><div class="head"><div><h3>Torso version 2</h3><p>[One-line description]</p></div>
+<div class="robot"><div class="slot"><span>Full robot<small>assets/v2-robot (.jpg, .png or .gif)</small></span><img src="assets/v2-robot.jpg" data-name="assets/v2-robot" data-next="png gif" alt="Full robot" onload="this.classList.add('on')" onerror="nextType(this)"></div></div></div>
 <div class="compare">
 <div class="stage"><div class="old"><div class="slot"><span>Before<small>assets/v2-old (.jpg, .png or .gif)</small></span><img src="assets/v2-old.jpg" data-name="assets/v2-old" data-next="png gif" alt="Before" onload="this.classList.add('on')" onerror="nextType(this)"></div></div>
 <div class="new"><div class="slot"><span>After<small>assets/v2-new (.jpg, .png or .gif)</small></span><img src="assets/v2-new.jpg" data-name="assets/v2-new" data-next="png gif" alt="After" onload="this.classList.add('on')" onerror="nextType(this)"></div></div><i></i></div>
 <input type="range" min="0" max="100" value="50" aria-label="Compare Torso version 2 before and after" oninput="this.parentNode.style.setProperty('--x',this.value+'%')">
 <div class="row"><span>Before</span><span>After</span></div></div>
 <h4>Improvements</h4>
-<ul class="gains"><li>Length reduced by [10]%</li><li>Height reduced by [10]%</li><li>Breadth reduced by [10]%</li><li>Weight reduced by [10]%</li><li>IP rating: [10]</li></ul></article><article class="version"><h3>Torso version 3</h3>
-<p>[Description line 1]<br>[Description line 2]<br>[Description line 3]</p>
+<ul class="gains"><li>Length reduced by [10]%</li><li>Height reduced by [10]%</li><li>Breadth reduced by [10]%</li><li>Weight reduced by [10]%</li><li>IP rating: [10]</li></ul></article><article class="version"><div class="head"><div><h3>Torso version 3</h3><p>[One-line description]</p></div>
+<div class="robot"><div class="slot"><span>Full robot<small>assets/v3-robot (.jpg, .png or .gif)</small></span><img src="assets/v3-robot.jpg" data-name="assets/v3-robot" data-next="png gif" alt="Full robot" onload="this.classList.add('on')" onerror="nextType(this)"></div></div></div>
 <div class="compare">
 <div class="stage"><div class="old"><div class="slot"><span>Before<small>assets/v3-old (.jpg, .png or .gif)</small></span><img src="assets/v3-old.jpg" data-name="assets/v3-old" data-next="png gif" alt="Before" onload="this.classList.add('on')" onerror="nextType(this)"></div></div>
 <div class="new"><div class="slot"><span>After<small>assets/v3-new (.jpg, .png or .gif)</small></span><img src="assets/v3-new.jpg" data-name="assets/v3-new" data-next="png gif" alt="After" onload="this.classList.add('on')" onerror="nextType(this)"></div></div><i></i></div>
 <input type="range" min="0" max="100" value="50" aria-label="Compare Torso version 3 before and after" oninput="this.parentNode.style.setProperty('--x',this.value+'%')">
 <div class="row"><span>Before</span><span>After</span></div></div>
 <h4>Improvements</h4>
-<ul class="gains"><li>Length reduced by [10]%</li><li>Height reduced by [10]%</li><li>Breadth reduced by [10]%</li><li>Weight reduced by [10]%</li><li>IP rating: [10]</li></ul></article><article class="version"><h3>Battery pack</h3>
-<p>[Description line 1]<br>[Description line 2]<br>[Description line 3]</p>
+<ul class="gains"><li>Length reduced by [10]%</li><li>Height reduced by [10]%</li><li>Breadth reduced by [10]%</li><li>Weight reduced by [10]%</li><li>IP rating: [10]</li></ul></article><article class="version"><div class="head"><div><h3>Battery pack</h3><p>[One-line description]</p></div>
+<div class="robot"><div class="slot"><span>Full robot<small>assets/battery-robot (.jpg, .png or .gif)</small></span><img src="assets/battery-robot.jpg" data-name="assets/battery-robot" data-next="png gif" alt="Full robot" onload="this.classList.add('on')" onerror="nextType(this)"></div></div></div>
 <div class="compare">
 <div class="stage"><div class="old"><div class="slot"><span>Before<small>assets/battery-old (.jpg, .png or .gif)</small></span><img src="assets/battery-old.jpg" data-name="assets/battery-old" data-next="png gif" alt="Before" onload="this.classList.add('on')" onerror="nextType(this)"></div></div>
 <div class="new"><div class="slot"><span>After<small>assets/battery-new (.jpg, .png or .gif)</small></span><img src="assets/battery-new.jpg" data-name="assets/battery-new" data-next="png gif" alt="After" onload="this.classList.add('on')" onerror="nextType(this)"></div></div><i></i></div>
@@ -130,4 +132,18 @@ header .wrap{padding-top:10px;padding-bottom:6px}
 const links=[...document.querySelectorAll('nav a')];
 const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('here',a.hash=='#'+e.target.id))}),{rootMargin:'-30% 0px -60% 0px'});
 document.querySelectorAll('section,footer').forEach(s=>spy.observe(s));
+// sliders sweep by themselves while on screen; touching one hands it to the visitor
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+document.querySelectorAll('.compare').forEach(c=>{
+  const r=c.querySelector('input');let frame,last,t=0,manual=false;
+  const set=v=>{r.value=v;c.style.setProperty('--x',v+'%')};
+  const step=now=>{if(last!==undefined)t+=now-last;last=now;set(50+40*Math.sin(t/5000*2*Math.PI));frame=requestAnimationFrame(step)};
+  const stop=()=>{cancelAnimationFrame(frame);frame=0;last=undefined};
+  const take=()=>{manual=true;stop()};
+  ['pointerdown','keydown','input'].forEach(e=>r.addEventListener(e,take));
+  new IntersectionObserver(([e])=>{
+    if(e.intersectionRatio>=.6){if(!frame&&!manual)frame=requestAnimationFrame(step)}
+    else if(!e.isIntersecting){stop();manual=false}
+  },{threshold:[0,.6]}).observe(c.querySelector('.stage'));
+});}
 </script></body></html>
