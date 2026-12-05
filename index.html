@@ -74,6 +74,10 @@ dialog{margin:auto;width:min(900px,92vw);max-height:92vh;border:0;padding:20px;b
 dialog::backdrop{background:rgba(23,20,28,.75)} dialog>button{display:block;margin:0 0 12px auto}
 dialog img{display:block;width:100%;max-height:65vh;object-fit:contain} dialog .slot{aspect-ratio:4/3;max-height:65vh;width:100%}
 @media(max-width:720px){.ticker figure{flex-basis:80%}}
+.version .gains{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;list-style:none;padding:0}
+.gains li{background:#f1ebfa;border-radius:10px;padding:10px 4px;text-align:center}
+.gains b{display:block;font-size:18px;white-space:nowrap} .gains span{display:block;font-size:12px;line-height:1.3;color:var(--muted)}
+@media(max-width:1000px){.version .gains{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style></head><body>
 <header><div class="wrap"><a class="brand" href="#top"><svg width="46" height="46" viewBox="0 0 48 48" aria-hidden="true"><polygon points="43.50,24.00 47.42,25.90 47.00,28.82 42.70,29.52 41.57,32.46 44.28,35.87 42.63,38.32 38.45,37.09 36.16,39.25 37.12,43.50 34.57,44.99 31.34,42.07 28.34,43.01 27.36,47.26 24.42,47.50 22.78,43.46 19.66,43.01 16.94,46.41 14.19,45.35 14.45,41.00 11.84,39.25 7.91,41.13 5.89,38.98 8.02,35.18 6.43,32.46 2.07,32.45 1.19,29.64 4.75,27.14 4.50,24.00 0.58,22.10 1.00,19.18 5.30,18.48 6.43,15.54 3.72,12.13 5.37,9.68 9.55,10.91 11.84,8.75 10.88,4.50 13.43,3.01 16.66,5.93 19.66,4.99 20.64,0.74 23.58,0.50 25.22,4.54 28.34,4.99 31.06,1.59 33.81,2.65 33.55,7.00 36.16,8.75 40.09,6.87 42.11,9.02 39.98,12.82 41.57,15.54 45.93,15.55 46.81,18.36 43.25,20.86" fill="#7c5cb8"/><circle cx="24" cy="24" r="15" fill="#fffdf2"/><text x="24" y="28.5" text-anchor="middle" font-size="13" font-weight="800" fill="#17141c">MK</text></svg>Marck Koothoor</a>
 <nav aria-label="Sections"><a href="#work">Work</a><a href="#about">About</a><a href="#news">News</a><a href="#designs">Designs</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a></nav></div></header>
@@ -92,7 +96,7 @@ dialog img{display:block;width:100%;max-height:65vh;object-fit:contain} dialog .
 <input type="range" min="0" max="100" value="50" aria-label="Compare Torso version 1 before and after" oninput="this.parentNode.style.setProperty('--x',this.value+'%')">
 <div class="row"><span>Before</span><span>After</span></div></div>
 <h4>Improvements</h4>
-<ul class="gains"><li>Length reduced by [10]%</li><li>Height reduced by [10]%</li><li>Breadth reduced by [10]%</li><li>Weight reduced by [10]%</li><li>IP rating: [10]</li></ul></article><article class="version"><div class="head"><div><h3>Torso version 2</h3><p>[One-line description]</p></div>
+<ul class="gains"><li><b>[10]%</b><span>Length reduced</span></li><li><b>[10]%</b><span>Height reduced</span></li><li><b>[10]%</b><span>Breadth reduced</span></li><li><b>[10]%</b><span>Weight reduced</span></li><li><b>IP [10]</b><span>IP rating</span></li></ul></article><article class="version"><div class="head"><div><h3>Torso version 2</h3><p>[One-line description]</p></div>
 <div class="robot"><div class="slot"><span>Full robot<small>assets/v2-robot (.jpg, .png or .gif)</small></span><img src="assets/v2-robot.jpg" data-name="assets/v2-robot" data-next="png gif" alt="Full robot" onload="this.classList.add('on')" onerror="nextType(this)"></div></div></div>
 <div class="compare">
 <div class="stage"><div class="old"><div class="slot"><span>Before<small>assets/v2-old (.jpg, .png or .gif)</small></span><img src="assets/v2-old.jpg" data-name="assets/v2-old" data-next="png gif" alt="Before" onload="this.classList.add('on')" onerror="nextType(this)"></div></div>
@@ -100,7 +104,7 @@ dialog img{display:block;width:100%;max-height:65vh;object-fit:contain} dialog .
 <input type="range" min="0" max="100" value="50" aria-label="Compare Torso version 2 before and after" oninput="this.parentNode.style.setProperty('--x',this.value+'%')">
 <div class="row"><span>Before</span><span>After</span></div></div>
 <h4>Improvements</h4>
-<ul class="gains"><li>Length reduced by [10]%</li><li>Height reduced by [10]%</li><li>Breadth reduced by [10]%</li><li>Weight reduced by [10]%</li><li>IP rating: [10]</li></ul></article><article class="version"><div class="head"><div><h3>Torso version 3</h3><p>[One-line description]</p></div>
+<ul class="gains"><li><b>[10]%</b><span>Length reduced</span></li><li><b>[10]%</b><span>Height reduced</span></li><li><b>[10]%</b><span>Breadth reduced</span></li><li><b>[10]%</b><span>Weight reduced</span></li><li><b>IP [10]</b><span>IP rating</span></li></ul></article><article class="version"><div class="head"><div><h3>Torso version 3</h3><p>[One-line description]</p></div>
 <div class="robot"><div class="slot"><span>Full robot<small>assets/v3-robot (.jpg, .png or .gif)</small></span><img src="assets/v3-robot.jpg" data-name="assets/v3-robot" data-next="png gif" alt="Full robot" onload="this.classList.add('on')" onerror="nextType(this)"></div></div></div>
 <div class="compare">
 <div class="stage"><div class="old"><div class="slot"><span>Before<small>assets/v3-old (.jpg, .png or .gif)</small></span><img src="assets/v3-old.jpg" data-name="assets/v3-old" data-next="png gif" alt="Before" onload="this.classList.add('on')" onerror="nextType(this)"></div></div>
@@ -108,7 +112,7 @@ dialog img{display:block;width:100%;max-height:65vh;object-fit:contain} dialog .
 <input type="range" min="0" max="100" value="50" aria-label="Compare Torso version 3 before and after" oninput="this.parentNode.style.setProperty('--x',this.value+'%')">
 <div class="row"><span>Before</span><span>After</span></div></div>
 <h4>Improvements</h4>
-<ul class="gains"><li>Length reduced by [10]%</li><li>Height reduced by [10]%</li><li>Breadth reduced by [10]%</li><li>Weight reduced by [10]%</li><li>IP rating: [10]</li></ul></article><article class="version"><div class="head"><div><h3>Battery pack</h3><p>[One-line description]</p></div>
+<ul class="gains"><li><b>[10]%</b><span>Length reduced</span></li><li><b>[10]%</b><span>Height reduced</span></li><li><b>[10]%</b><span>Breadth reduced</span></li><li><b>[10]%</b><span>Weight reduced</span></li><li><b>IP [10]</b><span>IP rating</span></li></ul></article><article class="version"><div class="head"><div><h3>Battery pack</h3><p>[One-line description]</p></div>
 <div class="robot"><div class="slot"><span>Full robot<small>assets/battery-robot (.jpg, .png or .gif)</small></span><img src="assets/battery-robot.jpg" data-name="assets/battery-robot" data-next="png gif" alt="Full robot" onload="this.classList.add('on')" onerror="nextType(this)"></div></div></div>
 <div class="compare">
 <div class="stage"><div class="old"><div class="slot"><span>Before<small>assets/battery-old (.jpg, .png or .gif)</small></span><img src="assets/battery-old.jpg" data-name="assets/battery-old" data-next="png gif" alt="Before" onload="this.classList.add('on')" onerror="nextType(this)"></div></div>
@@ -116,7 +120,7 @@ dialog img{display:block;width:100%;max-height:65vh;object-fit:contain} dialog .
 <input type="range" min="0" max="100" value="50" aria-label="Compare Battery pack before and after" oninput="this.parentNode.style.setProperty('--x',this.value+'%')">
 <div class="row"><span>Before</span><span>After</span></div></div>
 <h4>Improvements</h4>
-<ul class="gains"><li>Length reduced by [10]%</li><li>Height reduced by [10]%</li><li>Breadth reduced by [10]%</li><li>Weight reduced by [10]%</li><li>IP rating: [10]</li></ul></article></div></section>
+<ul class="gains"><li><b>[10]%</b><span>Length reduced</span></li><li><b>[10]%</b><span>Height reduced</span></li><li><b>[10]%</b><span>Breadth reduced</span></li><li><b>[10]%</b><span>Weight reduced</span></li><li><b>IP [10]</b><span>IP rating</span></li></ul></article></div></section>
 <section id="about" class="wrap"><h2>About</h2><div><p>[Who you are, where you work and what you design.]</p><p style="margin-top:14px">[Why you want to do an MS, and the areas that interest you.]</p></div></div></section>
 <section id="news" class="wrap"><h2>News</h2><ul class="list"><li><time>[Month Year]</time><p>[A milestone at work]</p></li><li><time>[Month Year]</time><p>[An award, course or certification]</p></li></ul></section>
 <section id="designs" class="wrap"><div class="title"><h2>Designs</h2><button type="button" id="pause">Pause</button></div><div class="ticker"><figure tabindex="0" role="button" aria-label="Enlarge design 1"><div class="slot"><span>Design 1 photo<small>assets/design-1 (.jpg, .png or .gif)</small></span><img src="assets/design-1.jpg" data-name="assets/design-1" data-next="png gif" alt="Design 1 photo" onload="this.classList.add('on')" onerror="nextType(this)"></div>
