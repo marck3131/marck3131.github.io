@@ -59,7 +59,7 @@ figcaption{margin-top:12px} figcaption p{color:var(--muted)}
 h1 span{display:block} h1 span:first-child{font-size:clamp(48px,7vw,80px)} h1 span:last-child{font-size:clamp(38px,5.4vw,62px)}
 .frame{border:3px solid var(--ink);padding:10px;background:var(--sheet);box-shadow:10px 10px 0 #c9bfa8}
 .frame .slot{aspect-ratio:4/5}
-.versions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 32px} .version{margin-bottom:0} .slot small{padding:0 6px;overflow-wrap:anywhere;font-size:12px}
+.versions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 32px} .version{margin-bottom:0} .slot small{padding:0 6px;overflow-wrap:anywhere;font-size:14px}
 @media(max-width:900px){.wrap.hero{grid-template-columns:minmax(0,1fr) 220px;gap:28px}}
 @media(max-width:720px){.versions{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:560px){.wrap.hero{grid-template-columns:minmax(0,1fr)}.frame{width:100%;max-width:300px}}
@@ -110,41 +110,42 @@ background-size:120px 120px,120px 120px,24px 24px,24px 24px}
 @media(max-width:720px){.gears{width:280px;opacity:.14}.gears.one{right:-140px}.gears.two{left:-150px}}
 .contact svg,.contact .ico{display:inline-block;width:22px;font-size:20px;text-align:center;vertical-align:-3px;margin-right:12px}
 .contact svg{height:22px;vertical-align:-5px} .contact p{line-height:2.1} .contact p span{margin-right:8px}
-.about p{margin-top:12px;max-width:56ch} .lead{margin-bottom:0}
-body{font-family:'Instrument Sans',system-ui,sans-serif;font-size:17px}
+.about p{margin-top:12px;max-width:56ch;font-size:20px} .lead{margin-bottom:0}
+body{font-family:'Instrument Sans',system-ui,sans-serif;font-size:19px}
 h1,h2,h3{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-stretch:100%;letter-spacing:-.01em}
 h1{line-height:.9;letter-spacing:-.025em} h1 span:first-child{font-size:clamp(64px,10vw,128px)}
-h1 span:last-child{font-size:clamp(64px,10vw,128px);font-style:italic}
-h1 span:first-child{display:inline-block;background:#d9e7a6;padding:0 .14em .04em;border-radius:.2em;margin-bottom:6px}
+h1 span:last-child{font-size:clamp(46px,7vw,90px);font-style:italic}
+h1 span:first-child{display:inline-block;margin-bottom:6px}
+h1 .hl{font-weight:400;background:#d9e7a6;padding:0 .1em .04em .05em;margin-left:-.02em;border-radius:.2em}
 h2{font-size:clamp(40px,5.2vw,60px);line-height:1;border-top:1.5px solid var(--ink);padding-top:18px;margin-bottom:22px;text-decoration:none}
-h3{font-size:25px;line-height:1.15}
+h3{font-size:29px;line-height:1.15}
 section h2{font-size:clamp(40px,5.2vw,60px)}
-.lead{font-family:'Instrument Sans',sans-serif;font-size:20px}
-.brand{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:14px}
-nav a{font-family:'JetBrains Mono',monospace;font-size:12.5px;text-transform:uppercase;letter-spacing:.04em;border-radius:3px}
+.lead{font-family:'Instrument Sans',sans-serif;font-size:23px}
+.brand{font-family:'JetBrains Mono',monospace;font-weight:500;font-size:16px}
+nav a{font-family:'JetBrains Mono',monospace;font-size:15px;text-transform:uppercase;letter-spacing:.03em;border-radius:3px}
 nav a:hover,nav a.here{background:#d9e7a6;color:var(--ink)}
 header{border-bottom:1.5px solid var(--ink)}
 time,.gains span,.slot small,.row,.title button,.top,button{font-family:'JetBrains Mono',monospace}
-time{font-size:13px;text-transform:uppercase;letter-spacing:.03em}
-.row{font-size:12.5px;text-transform:uppercase;font-weight:400}
+time{font-size:15px;text-transform:uppercase;letter-spacing:.03em}
+.row{font-size:14px;text-transform:uppercase;font-weight:400}
 .list li{border-top:1.5px solid var(--ink);padding:16px 0} .list li:last-child{border-bottom:1.5px solid var(--ink)}
-.list li h3{font-size:30px} .list li p{color:var(--muted)}
+.list li h3{font-size:32px} .list li p{color:var(--muted)}
 .cards article{border-top:1.5px solid var(--ink);background:transparent;padding:18px 0 8px}
 .cards article h3{font-size:30px}
 .gains li{background:var(--sheet);border:1.5px solid var(--ink);border-radius:0;padding:10px 4px}
-.gains b{font-family:'Instrument Serif',serif;font-weight:400;font-size:28px;line-height:1.1}
-.gains span{font-size:10.5px;text-transform:uppercase;letter-spacing:.03em}
+.gains b{font-family:'Instrument Serif',serif;font-weight:400;font-size:30px;line-height:1.1}
+.gains span{font-size:12px;text-transform:uppercase;letter-spacing:.03em}
 .compare .new .slot,.compare .new img{background:#e0d8c4}
 .compare i{background:var(--ink);width:2px;margin-left:-1px} .compare input{accent-color:var(--ink)}
 .slot{border:1.5px dashed #8b8271;background:var(--sheet)} .slot img{background:var(--sheet)}
 .frame{border:1.5px solid var(--ink);border-radius:18px;padding:8px;box-shadow:none;position:relative;background:var(--sheet)}
 .frame .slot{border-radius:11px}
-button{background:var(--ink);color:var(--paper);border:0;border-radius:99px;text-transform:uppercase;font-size:12px;letter-spacing:.04em}
+button{background:var(--ink);color:var(--paper);border:0;border-radius:99px;text-transform:uppercase;font-size:14px;letter-spacing:.04em}
 a{color:var(--ink);text-decoration-color:var(--ink)}
 .contact{background:var(--ink);color:var(--paper);border-top:0} .contact a,.contact h2{color:var(--paper)} .contact h2{border-top-color:var(--paper)}
 .contact a{text-decoration-color:var(--paper);text-decoration-thickness:2px} .contact :focus-visible{outline-color:var(--paper)}
 .title{border-top:1.5px solid var(--ink);padding-top:18px} .title h2{border-top:0;padding-top:0}
-.top{font-size:13px;text-transform:uppercase} 
+.top{font-size:15px;text-transform:uppercase} 
 .gears{stroke:var(--ink);opacity:.1}
 body::before{opacity:.55}
 .slot{border-radius:16px}
@@ -152,7 +153,7 @@ body::before{opacity:.55}
 .compare .slot,.compare .new .slot{border-radius:0}
 .gains li{border-radius:14px}
 .cards article{border:1.5px solid var(--ink);border-radius:20px;padding:20px 22px 14px;background:var(--sheet)}
-nav a{border-radius:99px;padding:7px 15px}
+nav a{border-radius:99px;padding:8px 12px}
 .ticker figure .slot{border-radius:18px}
 .robot .slot,.shot .slot{border-radius:14px}
 dialog{border-radius:22px} dialog img,dialog .slot{border-radius:14px}
@@ -166,7 +167,7 @@ input[type=range]{border-radius:99px}
 <nav aria-label="Sections"><a href="#about">About</a><a href="#work">Work</a><a href="#news">News</a><a href="#designs">Designs</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#background">Background</a><a href="#contact">Contact</a></nav></div></header>
 <main id="top">
 <div class="wrap hero" id="about">
-<div><h1><span>Marck</span><span>Koothoor</span></h1>
+<div><h1><span>M<b class="hl">arck</b></span><span>Koothoor</span></h1>
 <p class="lead">Associate Mechanical Engineer at Strider Robotics, designing quadruped robots. [Add one line on what you want to study in your MS.]</p>
 <div class="about"><p>[Who you are, where you work and what you design.]</p><p>[Why you want to do an MS, and the areas that interest you.]</p></div></div>
 <div class="frame"><div class="slot"><span>Your photo<small>assets/photo (.jpg, .png or .gif)</small></span><img data-name="photo" alt="Your photo" onload="this.classList.add('on')"></div></div>
