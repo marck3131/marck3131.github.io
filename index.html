@@ -155,6 +155,7 @@ body::before{opacity:.55}
 .stage{border-radius:18px;overflow:hidden}
 .compare .slot,.compare .new .slot{border-radius:0}
 .gains li{border-radius:14px}
+.version .bullets{{list-style:disc !important;padding-left:24px;margin:6px 0 0;font-size:19px;line-height:1.55}} .version .bullets li{{padding:1px 0}}
 .cards article{border:1.5px solid var(--ink);border-radius:20px;padding:20px 22px 14px;background:var(--sheet)}
 nav a{border-radius:99px;padding:8px 12px}
 .ticker figure .slot{border-radius:18px}
@@ -209,7 +210,7 @@ input[type=range]{border-radius:99px}
 <input type="range" min="0" max="100" value="50" aria-label="Compare Battery pack before and after" oninput="this.parentNode.style.setProperty('--x',this.value+'%')">
 <div class="row"><span>Before</span><span>After</span></div></div>
 <h4>Improvements</h4>
-<ul class="gains"><li><b>[10]%</b><span>Length reduced</span></li><li><b>[10]%</b><span>Height reduced</span></li><li><b>[10]%</b><span>Breadth reduced</span></li><li><b>[10]%</b><span>Weight reduced</span></li><li><b>IP [10]</b><span>IP rating</span></li></ul></article></div></section>
+<ul class="bullets"><li>Compact design</li><li>IP 67 rated</li><li>Single-hand push-pull latch mechanism</li><li>Better thermals for BMS MOSFETs</li></ul></article></div></section>
 <section id="mentors" class="wrap"><h2>People I’ve learned from</h2><div class="cards"><article><h3>[Name]</h3><p>[Role, organisation]</p><p>[What you learned from them.]</p></article><article><h3>[Name]</h3><p>[Role, organisation]</p><p>[What you learned from them.]</p></article><article><h3>[Name]</h3><p>[Role, organisation]</p><p>[What you learned from them.]</p></article></div></section>
 <section id="news" class="wrap"><h2>News</h2><ul class="list news"><li><time>[Month Year]</time><p>[Exhibition name, city: what you presented]</p><div class="shot"><div class="slot"><span>Photo<small>assets/news-1 (.jpg, .png or .gif)</small></span><img data-name="news-1" alt="Photo" onload="this.classList.add('on')"></div></div></li><li><time>[Month Year]</time><p>[Exhibition name, city: what you presented]</p><div class="shot"><div class="slot"><span>Photo<small>assets/news-2 (.jpg, .png or .gif)</small></span><img data-name="news-2" alt="Photo" onload="this.classList.add('on')"></div></div></li><li><time>[Month Year]</time><p>[An award, course or certification]</p><div class="shot"><div class="slot"><span>Photo<small>assets/news-3 (.jpg, .png or .gif)</small></span><img data-name="news-3" alt="Photo" onload="this.classList.add('on')"></div></div></li></ul></section>
 <section id="designs" class="wrap"><div class="title"><h2>Designs</h2><button type="button" id="pause">Pause</button></div><div class="ticker"><figure tabindex="0" role="button" aria-label="Enlarge design 1"><div class="slot"><span>Design 1 photo<small>assets/design-1 (.jpg, .png or .gif)</small></span><img data-name="design-1" alt="Design 1 photo" onload="this.classList.add('on')"></div>
