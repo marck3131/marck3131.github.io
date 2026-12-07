@@ -234,7 +234,7 @@ input[type=range]{border-radius:99px}
 <script>
 // Pictures in the assets folder. Add each new file name here, e.g. 'design-1.jpg'
 const FILES=['photo.jpg','v1-robot.png'];
-document.querySelectorAll('.slot img').forEach(i=>{const f=FILES.find(f=>f.slice(0,f.lastIndexOf('.'))===i.dataset.name);if(f)i.src='assets/'+f;else i.remove()});
+document.querySelectorAll('.slot img').forEach(i=>{const f=FILES.find(f=>f.slice(0,f.lastIndexOf('.'))===i.dataset.name);if(f)i.src='assets/'+f+'?v=2';else i.remove()});
 // background gears turn with scrolling; the small one counter-rotates at the 20:12 tooth ratio
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
   const turn=()=>{const a=scrollY*.12;
