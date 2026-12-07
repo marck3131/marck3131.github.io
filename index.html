@@ -159,6 +159,11 @@ body::before{opacity:.55}
 .cards article{border:1.5px solid var(--ink);border-radius:20px;padding:20px 22px 14px;background:var(--sheet)}
 nav a{border-radius:99px;padding:8px 12px}
 .ticker figure .slot{border-radius:18px}
+.ticker{display:grid !important;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px 14px;overflow:visible !important}
+.ticker figure{padding:0 !important;flex:none !important}
+.ticker figcaption h3{font-size:24px}
+@media(max-width:1000px){.ticker{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.ticker{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .robot .slot,.shot .slot{border-radius:14px}
 dialog{border-radius:22px} dialog img,dialog .slot{border-radius:14px}
 .contact{border-radius:32px 32px 0 0}
@@ -213,7 +218,7 @@ input[type=range]{border-radius:99px}
 <ul class="bullets"><li>Compact design</li><li>IP 67 rated</li><li>Single-hand push-pull latch mechanism</li><li>Better thermals for BMS</li></ul></article></div></section>
 <section id="mentors" class="wrap"><h2>People I’ve learned from</h2><div class="cards"><article><h3>[Name]</h3><p>[Role, organisation]</p><p>[What you learned from them.]</p></article><article><h3>[Name]</h3><p>[Role, organisation]</p><p>[What you learned from them.]</p></article><article><h3>[Name]</h3><p>[Role, organisation]</p><p>[What you learned from them.]</p></article></div></section>
 <section id="news" class="wrap"><h2>News</h2><ul class="list news"><li><time>[Month Year]</time><p>[Exhibition name, city: what you presented]</p><div class="shot"><div class="slot"><span>Photo<small>assets/news-1 (.jpg, .png or .gif)</small></span><img data-name="news-1" alt="Photo" onload="this.classList.add('on')"></div></div></li><li><time>[Month Year]</time><p>[Exhibition name, city: what you presented]</p><div class="shot"><div class="slot"><span>Photo<small>assets/news-2 (.jpg, .png or .gif)</small></span><img data-name="news-2" alt="Photo" onload="this.classList.add('on')"></div></div></li><li><time>[Month Year]</time><p>[An award, course or certification]</p><div class="shot"><div class="slot"><span>Photo<small>assets/news-3 (.jpg, .png or .gif)</small></span><img data-name="news-3" alt="Photo" onload="this.classList.add('on')"></div></div></li></ul></section>
-<section id="designs" class="wrap"><div class="title"><h2>Designs</h2><button type="button" id="pause">Pause</button></div><div class="ticker"><figure><div class="slot"><span>Design 1 photo<small>assets/design-1 (.jpg, .png or .gif)</small></span><img data-name="design-1" alt="Design 1 photo" onload="this.classList.add('on')"></div>
+<section id="designs" class="wrap"><div class="title"><h2>Designs</h2></div><div class="ticker"><figure><div class="slot"><span>Design 1 photo<small>assets/design-1 (.jpg, .png or .gif)</small></span><img data-name="design-1" alt="Design 1 photo" onload="this.classList.add('on')"></div>
 <figcaption><h3>Robot Foot</h3><p>PU rubber foot, molded</p></figcaption></figure><figure><div class="slot"><span>Design 2 photo<small>assets/design-2 (.jpg, .png or .gif)</small></span><img data-name="design-2" alt="Design 2 photo" onload="this.classList.add('on')"></div>
 <figcaption><h3>Compute Module</h3><p>IP 67 rated with heatsink and connectors</p></figcaption></figure><figure><div class="slot"><span>Design 3 photo<small>assets/design-3 (.jpg, .png or .gif)</small></span><img data-name="design-3" alt="Design 3 photo" onload="this.classList.add('on')"></div>
 <figcaption><h3>Robot Face</h3><p>Mounting for RealSense D456 & Livox M360</p></figcaption></figure><figure><div class="slot"><span>Design 4 photo<small>assets/design-4 (.jpg, .png or .gif)</small></span><img data-name="design-4" alt="Design 4 photo" onload="this.classList.add('on')"></div>
@@ -222,7 +227,8 @@ input[type=range]{border-radius:99px}
 <figcaption><h3>Actuator v01</h3><p>16:1 reduction ratio, 3.1 kg</p></figcaption></figure><figure><div class="slot"><span>Design 7 photo<small>assets/design-7 (.jpg, .png or .gif)</small></span><img data-name="design-7" alt="Design 7 photo" onload="this.classList.add('on')"></div>
 <figcaption><h3>Navigation stack mount</h3><p>Enclosure for Jetson Orin for autonomous applications</p></figcaption></figure><figure><div class="slot"><span>Design 8 photo<small>assets/design-8 (.jpg, .png or .gif)</small></span><img data-name="design-8" alt="Design 8 photo" onload="this.classList.add('on')"></div>
 <figcaption><h3>High Covers</h3><p>TPU mounts to dampen impacts</p></figcaption></figure><figure><div class="slot"><span>Design 9 photo<small>assets/design-9 (.jpg, .png or .gif)</small></span><img data-name="design-9" alt="Design 9 photo" onload="this.classList.add('on')"></div>
-<figcaption><h3>Robot Box</h3><p>Foam cutout for travel case box</p></figcaption></figure></div></section>
+<figcaption><h3>Robot Box</h3><p>Foam cutout for travel case box</p></figcaption></figure><figure><div class="slot"><span>Design 10 photo<small>assets/design-10 (.jpg, .png or .gif)</small></span><img data-name="design-10" alt="Design 10 photo" onload="this.classList.add('on')"></div>
+<figcaption><h3>Kneejoint Coupler</h3><p>Wire looping mechanism integrated in knee couplers</p></figcaption></figure></div></section>
 
 <section id="experience" class="wrap"><h2>Experience</h2><ul class="list">
 <li><time>Nov 2026 to present</time><div><h3>Associate Product Manager, Strider Robotics</h3></div></li>
@@ -238,8 +244,8 @@ input[type=range]{border-radius:99px}
 <footer id="contact" class="contact"><div class="wrap foot"><div><h2>Contact</h2><p><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" role="img" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Email:</span> <a href="mailto:marckkoothoor@gmail.com" style="margin-right:20px">Personal</a><a href="mailto:mjkoothoor_b20@pe.vjti.ac.in" style="margin-right:20px">Institute</a><a href="mailto:marck@strider-robotics.in" style="margin-right:20px">Work</a><br><i class="fa-brands fa-linkedin ico" aria-hidden="true"></i>LinkedIn: <a href="https://www.linkedin.com/in/marck-koothoor/">marck-koothoor</a><br><i class="fa-brands fa-github ico" aria-hidden="true"></i>GitHub: <a href="https://github.com/marck3131">marck3131</a></p></div><a class="top" href="#top">Back to top <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10.5"/><path d="M12 17V7M7.5 11.5 12 7l4.5 4.5"/></svg></a></div></footer>
 <script>
 // Pictures in the assets folder. Add each new file name here, e.g. 'design-1.jpg'
-const FILES=['photo.jpg','v1-robot.png','v2-robot.png','v3-robot.png','v1-old.png','v1-new.png','v2-old.png','v2-new.png','battery-old.png','battery-new.png','v3-old.png','v3-new.png','design-2.png','design-3.png','design-4.png','design-5.png','design-6.png','design-1.png','design-7.png','design-8.png','design-9.png'];
-document.querySelectorAll('.slot img').forEach(i=>{const f=FILES.find(f=>f.slice(0,f.lastIndexOf('.'))===i.dataset.name);if(f)i.src='assets/'+f+'?v=17';else i.remove()});
+const FILES=['photo.jpg','v1-robot.png','v2-robot.png','v3-robot.png','v1-old.png','v1-new.png','v2-old.png','v2-new.png','battery-old.png','battery-new.png','v3-old.png','v3-new.png','design-2.png','design-3.png','design-4.png','design-5.png','design-6.png','design-1.png','design-7.png','design-8.png','design-9.png','design-10.png'];
+document.querySelectorAll('.slot img').forEach(i=>{const f=FILES.find(f=>f.slice(0,f.lastIndexOf('.'))===i.dataset.name);if(f)i.src='assets/'+f+'?v=18';else i.remove()});
 // background gears turn with scrolling; the small one counter-rotates at the 20:12 tooth ratio
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
   const turn=()=>{const a=scrollY*.12;
@@ -264,19 +270,4 @@ document.querySelectorAll('.compare').forEach(c=>{
     else if(!e.isIntersecting){stop();manual=false}
   },{threshold:[0,.6]}).observe(c.querySelector('.stage'));
 });}
-// designs strip: loops left to right; pauses on hover, focus, button or zoom
-const strip=document.querySelector('.ticker'),zoom={open:false},btn=document.getElementById('pause');
-const originals=[...strip.children];
-originals.forEach(f=>{const c=f.cloneNode(true);c.setAttribute('aria-hidden','true');c.tabIndex=-1;strip.append(c)});
-let paused=matchMedia('(prefers-reduced-motion: reduce)').matches,hover=false,pos=null,prev;
-const label=()=>btn.textContent=paused?'Play':'Pause';label();
-btn.onclick=()=>{paused=!paused;label()};
-strip.addEventListener('pointerenter',()=>hover=true);
-['pointerleave','pointercancel','pointerup'].forEach(e=>strip.addEventListener(e,ev=>{if(e!=='pointerup'||ev.pointerType==='touch')hover=false}));
-const roll=now=>{const dt=Math.min(now-(prev??now),50);prev=now;
-  const half=strip.children[originals.length].offsetLeft-strip.children[0].offsetLeft;
-  if(paused||hover||zoom.open||strip.contains(document.activeElement))pos=null;
-  else{if(pos===null)pos=strip.scrollLeft;pos-=dt*.04;if(pos<=0)pos+=half;strip.scrollLeft=pos}
-  requestAnimationFrame(roll)};
-requestAnimationFrame(roll);
 </script></body></html>
