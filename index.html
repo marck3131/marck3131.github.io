@@ -263,7 +263,7 @@ if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
 document.querySelectorAll('.compare').forEach(c=>{
   const r=c.querySelector('input');let frame,last,t=0,manual=false;
   const set=v=>{r.value=v;c.style.setProperty('--x',v+'%')};
-  const step=now=>{if(last!==undefined)t+=now-last;last=now;set(50+40*Math.sin(t/5000*2*Math.PI));frame=requestAnimationFrame(step)};
+  const step=now=>{if(last!==undefined)t+=now-last;last=now;set(50+40*Math.sin(t/9000*2*Math.PI));frame=requestAnimationFrame(step)};
   const stop=()=>{cancelAnimationFrame(frame);frame=0;last=undefined};
   const take=()=>{manual=true;stop()};
   ['pointerdown','keydown','input'].forEach(e=>r.addEventListener(e,take));
