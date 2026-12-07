@@ -220,7 +220,7 @@ input[type=range]{border-radius:99px}
 <figcaption><h3>Robot Tail</h3><p>Mounting for antennas & Livox M360</p></figcaption></figure><figure><div class="slot"><span>Design 5 photo<small>assets/design-5 (.jpg, .png or .gif)</small></span><img data-name="design-5" alt="Design 5 photo" onload="this.classList.add('on')"></div>
 <figcaption><h3>Actuator v02</h3><p>Improved motor thermals, 2.8 kg</p></figcaption></figure><figure><div class="slot"><span>Design 6 photo<small>assets/design-6 (.jpg, .png or .gif)</small></span><img data-name="design-6" alt="Design 6 photo" onload="this.classList.add('on')"></div>
 <figcaption><h3>Actuator v01</h3><p>16:1 reduction ratio, 3.1 kg</p></figcaption></figure><figure><div class="slot"><span>Design 7 photo<small>assets/design-7 (.jpg, .png or .gif)</small></span><img data-name="design-7" alt="Design 7 photo" onload="this.classList.add('on')"></div>
-<figcaption><h3>[Design 7 name]</h3><p>[One line: what it does and what you designed.]</p></figcaption></figure></div></section>
+<figcaption><h3>Navigation stack mount</h3><p>Enclosure for Jetson Orin for autonomous applications</p></figcaption></figure></div></section>
 
 <section id="experience" class="wrap"><h2>Experience</h2><ul class="list">
 <li><time>Nov 2026 to present</time><div><h3>Associate Product Manager, Strider Robotics</h3></div></li>
@@ -236,8 +236,8 @@ input[type=range]{border-radius:99px}
 <footer id="contact" class="contact"><div class="wrap foot"><div><h2>Contact</h2><p><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" role="img" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Email:</span> <a href="mailto:marckkoothoor@gmail.com" style="margin-right:20px">Personal</a><a href="mailto:mjkoothoor_b20@pe.vjti.ac.in" style="margin-right:20px">Institute</a><a href="mailto:marck@strider-robotics.in" style="margin-right:20px">Work</a><br><i class="fa-brands fa-linkedin ico" aria-hidden="true"></i>LinkedIn: <a href="https://www.linkedin.com/in/marck-koothoor/">marck-koothoor</a><br><i class="fa-brands fa-github ico" aria-hidden="true"></i>GitHub: <a href="https://github.com/marck3131">marck3131</a></p></div><a class="top" href="#top">Back to top <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10.5"/><path d="M12 17V7M7.5 11.5 12 7l4.5 4.5"/></svg></a></div></footer>
 <script>
 // Pictures in the assets folder. Add each new file name here, e.g. 'design-1.jpg'
-const FILES=['photo.jpg','v1-robot.png','v2-robot.png','v3-robot.png','v1-old.png','v1-new.png','v2-old.png','v2-new.png','battery-old.png','battery-new.png','v3-old.png','v3-new.png','design-2.png','design-3.png','design-4.png','design-5.png','design-6.png','design-1.png'];
-document.querySelectorAll('.slot img').forEach(i=>{const f=FILES.find(f=>f.slice(0,f.lastIndexOf('.'))===i.dataset.name);if(f)i.src='assets/'+f+'?v=14';else i.remove()});
+const FILES=['photo.jpg','v1-robot.png','v2-robot.png','v3-robot.png','v1-old.png','v1-new.png','v2-old.png','v2-new.png','battery-old.png','battery-new.png','v3-old.png','v3-new.png','design-2.png','design-3.png','design-4.png','design-5.png','design-6.png','design-1.png','design-7.png'];
+document.querySelectorAll('.slot img').forEach(i=>{const f=FILES.find(f=>f.slice(0,f.lastIndexOf('.'))===i.dataset.name);if(f)i.src='assets/'+f+'?v=15';else i.remove()});
 // background gears turn with scrolling; the small one counter-rotates at the 20:12 tooth ratio
 if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
   const turn=()=>{const a=scrollY*.12;
