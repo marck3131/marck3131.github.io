@@ -156,6 +156,8 @@ body::before{opacity:.55}
 .compare .slot,.compare .new .slot{border-radius:0}
 .gains li{border-radius:14px}
 .version .bullets{list-style:disc !important;padding-left:24px;margin:6px 0 0;font-size:19px;line-height:1.55} .version .bullets li{padding:1px 0}
+.roles{display:flex;align-items:center;gap:28px;flex-wrap:wrap} .roles .lead{margin:0} .roles .past{margin-top:6px;font-size:.82em;opacity:.8} .roles .past span{font-family:'JetBrains Mono',monospace;font-size:.7em;letter-spacing:.04em} .clogo{height:56px;width:auto;border-left:1.5px solid var(--ink);padding-left:28px}
+@media(max-width:720px){.clogo{border-left:0;padding-left:0;height:44px}}
 .version .gains.slots{grid-template-columns:repeat(2,minmax(0,1fr)) !important;gap:10px !important}
 .version .gains.slots li{display:flex;align-items:center;justify-content:flex-start;text-align:left;min-height:68px;padding:12px 20px;border-radius:22px;font-size:19px;line-height:1.25}
 .version.v3 .head,.version.battery .head{min-height:112px;align-items:center}
@@ -186,7 +188,7 @@ input[type=range]{border-radius:99px}
 <main id="top">
 <div class="wrap hero" id="about">
 <div><h1><span><b class="hl">Marck</b></span><span>Koothoor</span></h1>
-<p class="lead">Associate Mechanical Engineer at Strider Robotics, designing quadruped robots. [Add one line on what you want to study in your MS.]</p>
+<div class="roles"><div><p class="lead">Associate Product Manager</p><p class="lead past">Ex Associate Mechanical Engineer<br><span>Jan 2025 – Nov 2026</span></p></div><img class="clogo" src="assets/strider-logo.png?v=1" alt="Strider Robotics"></div>
 <div class="about"><p>[Who you are, where you work and what you design.]</p><p>[Why you want to do an MS, and the areas that interest you.]</p></div></div>
 <div class="frame"><div class="slot"><span>Your photo<small>assets/photo (.jpg, .png or .gif)</small></span><img data-name="photo" alt="Your photo" onload="this.classList.add('on')"></div></div>
 </div>
