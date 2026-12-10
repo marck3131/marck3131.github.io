@@ -160,7 +160,8 @@ body::before{opacity:.55}
 .version .gains.slots li{display:flex;align-items:center;justify-content:flex-start;text-align:left;min-height:68px;padding:12px 20px;border-radius:22px;font-size:19px;line-height:1.25}
 .version.v3 .head,.version.battery .head{min-height:112px;align-items:center}
 .cards article{border:1.5px solid var(--ink);border-radius:20px;padding:20px 22px 14px;background:var(--sheet)}
-#mentors .cards{grid-template-columns:repeat(6,1fr)} #mentors .cards article{grid-column:span 2} #mentors .cards article:nth-child(n+4){grid-column:span 3}
+#mentors .cards{grid-template-columns:repeat(5,minmax(0,1fr));gap:12px} #mentors .cards article,#mentors .cards article:nth-child(n+4){grid-column:auto;padding:18px 16px 12px} #mentors .cards article h3{font-size:22px;overflow-wrap:anywhere} #mentors .cards article p{font-size:16px}
+@media(max-width:1000px){#mentors .cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:720px){#mentors .cards{grid-template-columns:1fr} #mentors .cards article,#mentors .cards article:nth-child(n+4){grid-column:auto}}
 nav a{border-radius:99px;padding:8px 12px}
 .ticker figure .slot{border-radius:18px}
